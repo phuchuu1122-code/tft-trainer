@@ -7,7 +7,7 @@ export function tText(text: LocalizedText | undefined, lang: Lang): string {
 
 export const UI_STRINGS = {
   appTitle: { vi: 'TFT Mùa 19 Trainer', en: 'TFT Set 19 Trainer' },
-  appSubtitle: { vi: 'Prismatic Tour • PWA', en: 'Prismatic Tour • PWA' },
+  appSubtitle: { vi: 'Prismatic Tour • Phuc Huu Dang', en: 'Prismatic Tour • Phuc Huu Dang' },
   patchLabel: { vi: 'Phiên bản', en: 'Patch' },
   installPwa: { vi: 'Cài ứng dụng', en: 'Install App' },
   offlineReady: { vi: 'Sẵn sàng Offline', en: 'Offline Ready' },
