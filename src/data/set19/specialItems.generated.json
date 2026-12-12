@@ -1,0 +1,1126 @@
+{
+  "artifacts": [
+    {
+      "id": "DA_Artifact_AegisOfDawn",
+      "category": "artifact",
+      "name": {
+        "en": "Aegis of Dawn",
+        "vi": "Khiên Hừng Đông"
+      },
+      "desc": {
+        "en": "Aegis of Dawn Artifact",
+        "vi": "Đồ Tạo Tác Khiên Hừng Đông"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_AegisOfDawn.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_Artifact_AegisOfDusk",
+      "category": "artifact",
+      "name": {
+        "en": "Aegis of Dusk",
+        "vi": "Khiên Hoàng Hôn"
+      },
+      "desc": {
+        "en": "Aegis of Dusk Artifact",
+        "vi": "Đồ Tạo Tác Khiên Hoàng Hôn"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_AegisOfDusk.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_Artifact_BlightingJewel",
+      "category": "artifact",
+      "name": {
+        "en": "Blighting Jewel",
+        "vi": "Đá Hắc Hóa"
+      },
+      "desc": {
+        "en": "Blighting Jewel Artifact",
+        "vi": "Đồ Tạo Tác Đá Hắc Hóa"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_BlightingJewel.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_Artifact_CappaJuice",
+      "category": "artifact",
+      "name": {
+        "en": "Cappa Juice",
+        "vi": "Nước Cappa"
+      },
+      "desc": {
+        "en": "Cappa Juice Artifact",
+        "vi": "Đồ Tạo Tác Nước Cappa"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_CappaJuice.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_Artifact_Dawncore",
+      "category": "artifact",
+      "name": {
+        "en": "Dawncore",
+        "vi": "Lõi Bình Minh"
+      },
+      "desc": {
+        "en": "Dawncore Artifact",
+        "vi": "Đồ Tạo Tác Lõi Bình Minh"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Dawncore.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_Artifact_DeathsDefiance",
+      "category": "artifact",
+      "name": {
+        "en": "Death's Defiance",
+        "vi": "Vũ Khúc Tử Thần"
+      },
+      "desc": {
+        "en": "Death's Defiance Artifact",
+        "vi": "Đồ Tạo Tác Vũ Khúc Tử Thần"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_DeathsDefiance.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_Artifact_EternalPact",
+      "category": "artifact",
+      "name": {
+        "en": "Eternal Pact",
+        "vi": "Khế Ước Vĩnh Hằng"
+      },
+      "desc": {
+        "en": "Eternal Pact Artifact",
+        "vi": "Đồ Tạo Tác Khế Ước Vĩnh Hằng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_EternalPact.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_Fishbones",
+      "category": "artifact",
+      "name": {
+        "en": "Fishbones",
+        "vi": "Pháo Xương Cá"
+      },
+      "desc": {
+        "en": "Fishbones Artifact",
+        "vi": "Đồ Tạo Tác Pháo Xương Cá"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Fishbones.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_ForbiddenIdol",
+      "category": "artifact",
+      "name": {
+        "en": "Forbidden Idol",
+        "vi": "Dị Vật Tai Ương"
+      },
+      "desc": {
+        "en": "Forbidden Idol Artifact",
+        "vi": "Đồ Tạo Tác Dị Vật Tai Ương"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_ForbiddenIdol.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_GamblersBlade",
+      "category": "artifact",
+      "name": {
+        "en": "Gambler's Blade",
+        "vi": "Kiếm Của Tay Bạc"
+      },
+      "desc": {
+        "en": "Gambler's Blade Artifact",
+        "vi": "Đồ Tạo Tác Kiếm Của Tay Bạc"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_GamblersBlade.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_GoldCollector",
+      "category": "artifact",
+      "name": {
+        "en": "Gold Collector",
+        "vi": "Đại Bác Hải Tặc"
+      },
+      "desc": {
+        "en": "Gold Collector Artifact",
+        "vi": "Đồ Tạo Tác Đại Bác Hải Tặc"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_GoldCollector.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_HellfireHatchet",
+      "category": "artifact",
+      "name": {
+        "en": "Hellfire Hatchet",
+        "vi": "Rìu Hỏa Ngục"
+      },
+      "desc": {
+        "en": "Hellfire Hatchet Artifact",
+        "vi": "Đồ Tạo Tác Rìu Hỏa Ngục"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_HellfireHatchet.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_HorizonFocus",
+      "category": "artifact",
+      "name": {
+        "en": "Horizon Focus",
+        "vi": "Kính Nhắm Ma Pháp"
+      },
+      "desc": {
+        "en": "Horizon Focus Artifact",
+        "vi": "Đồ Tạo Tác Kính Nhắm Ma Pháp"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_HorizonFocus.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_Artifact_Hullcrusher",
+      "category": "artifact",
+      "name": {
+        "en": "Hullcrusher",
+        "vi": "Thần Búa Tiến Công"
+      },
+      "desc": {
+        "en": "Hullcrusher Artifact",
+        "vi": "Đồ Tạo Tác Thần Búa Tiến Công"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Hullcrusher.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_Artifact_InfinityForce",
+      "category": "artifact",
+      "name": {
+        "en": "Infinity Force",
+        "vi": "Tam Luyện Kiếm"
+      },
+      "desc": {
+        "en": "Infinity Force Artifact",
+        "vi": "Đồ Tạo Tác Tam Luyện Kiếm"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_InfinityForce.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_LichBane",
+      "category": "artifact",
+      "name": {
+        "en": "Lich Bane",
+        "vi": "Kiếm Tai Ương"
+      },
+      "desc": {
+        "en": "Lich Bane Artifact",
+        "vi": "Đồ Tạo Tác Kiếm Tai Ương"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_LichBane.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_Artifact_LightshieldCrest",
+      "category": "artifact",
+      "name": {
+        "en": "Lightshield Crest",
+        "vi": "Huy Hiệu Thánh Khiên"
+      },
+      "desc": {
+        "en": "Lightshield Crest Artifact",
+        "vi": "Đồ Tạo Tác Huy Hiệu Thánh Khiên"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_LightshieldCrest.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_LudensTempest",
+      "category": "artifact",
+      "name": {
+        "en": "Luden's Tempest",
+        "vi": "Bão Tố Luden"
+      },
+      "desc": {
+        "en": "Luden's Tempest Artifact",
+        "vi": "Đồ Tạo Tác Bão Tố Luden"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_LudensTempest.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_Manazane",
+      "category": "artifact",
+      "name": {
+        "en": "Manazane",
+        "vi": "Thánh Kiếm Manazane"
+      },
+      "desc": {
+        "en": "Manazane Artifact",
+        "vi": "Đồ Tạo Tác Thánh Kiếm Manazane"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Manazane.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_Mittens",
+      "category": "artifact",
+      "name": {
+        "en": "Mittens",
+        "vi": "Găng Đấu Sĩ"
+      },
+      "desc": {
+        "en": "Mittens Artifact",
+        "vi": "Đồ Tạo Tác Găng Đấu Sĩ"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_Mittens.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_Artifact_MogulsMail",
+      "category": "artifact",
+      "name": {
+        "en": "Mogul's Mail",
+        "vi": "Giáp Đại Hãn"
+      },
+      "desc": {
+        "en": "Mogul's Mail Artifact",
+        "vi": "Đồ Tạo Tác Giáp Đại Hãn"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_MogulsMail.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_Artifact_NavoriFlickerblade",
+      "category": "artifact",
+      "name": {
+        "en": "Flickerblades",
+        "vi": "Đao Chớp"
+      },
+      "desc": {
+        "en": "Flickerblades Artifact",
+        "vi": "Đồ Tạo Tác Đao Chớp"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_NavoriFlickerblade.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_RapidFireCannon",
+      "category": "artifact",
+      "name": {
+        "en": "Rapid Firecannon",
+        "vi": "Đại Bác Liên Thanh"
+      },
+      "desc": {
+        "en": "Rapid Firecannon Artifact",
+        "vi": "Đồ Tạo Tác Đại Bác Liên Thanh"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_RapidFireCannon.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_SeekersArmguard",
+      "category": "artifact",
+      "name": {
+        "en": "Seeker's Armguard",
+        "vi": "Giáp Tay Seeker"
+      },
+      "desc": {
+        "en": "Seeker's Armguard Artifact",
+        "vi": "Đồ Tạo Tác Giáp Tay Seeker"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_SeekersArmguard.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_SilvermereDawn",
+      "category": "artifact",
+      "name": {
+        "en": "Silvermere Dawn",
+        "vi": "Chùy Bạch Ngân"
+      },
+      "desc": {
+        "en": "Silvermere Dawn Artifact",
+        "vi": "Đồ Tạo Tác Chùy Bạch Ngân"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_SilvermereDawn.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_Artifact_StatikkShiv",
+      "category": "artifact",
+      "name": {
+        "en": "Statikk Shiv",
+        "vi": "Dao Điện Statikk"
+      },
+      "desc": {
+        "en": "Statikk Shiv Artifact",
+        "vi": "Đồ Tạo Tác Dao Điện Statikk"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_StatikkShiv.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_TheIndomitable",
+      "category": "artifact",
+      "name": {
+        "en": "The Indomitable",
+        "vi": "Bất Khuất"
+      },
+      "desc": {
+        "en": "The Indomitable Artifact",
+        "vi": "Đồ Tạo Tác Bất Khuất"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_TheIndomitable.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_Artifact_TitanicHydra",
+      "category": "artifact",
+      "name": {
+        "en": "Titanic Hydra",
+        "vi": "Rìu Đại Mãng Xà"
+      },
+      "desc": {
+        "en": "Titanic Hydra Artifact",
+        "vi": "Đồ Tạo Tác Rìu Đại Mãng Xà"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_TitanicHydra.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_Artifact_VoidGauntlet",
+      "category": "artifact",
+      "name": {
+        "en": "Void Gauntlet",
+        "vi": "Găng Hư Không"
+      },
+      "desc": {
+        "en": "Void Gauntlet Artifact",
+        "vi": "Đồ Tạo Tác Găng Hư Không"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_VoidGauntlet.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_WitsEnd",
+      "category": "artifact",
+      "name": {
+        "en": "Wit's End",
+        "vi": "Đao Tím"
+      },
+      "desc": {
+        "en": "Wit's End Artifact",
+        "vi": "Đồ Tạo Tác Đao Tím"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_WitsEnd.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_Artifact_ZhonyasParadox",
+      "category": "artifact",
+      "name": {
+        "en": "Zhonya's Paradox",
+        "vi": "Lưỡng Cực Zhonya"
+      },
+      "desc": {
+        "en": "Zhonya's Paradox Artifact",
+        "vi": "Đồ Tạo Tác Lưỡng Cực Zhonya"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_Artifact_ZhonyasParadox.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    }
+  ],
+  "radiants": [
+    {
+      "id": "DA_AdaptiveHelm_Radiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Adaptive Helm",
+        "vi": "Mũ Thích Nghi Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Adaptive Helm",
+        "vi": "Phiên bản Ánh Sáng của Mũ Thích Nghi Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_AdaptiveHelm_Radiant.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_ArchangelsStaffRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Archangel's Staff",
+        "vi": "Quyền Trượng Thiên Thần Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Archangel's Staff",
+        "vi": "Phiên bản Ánh Sáng của Quyền Trượng Thiên Thần Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ArchangelsStaffRadiant.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_BloodthirsterRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Bloodthirster",
+        "vi": "Huyết Kiếm Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Bloodthirster",
+        "vi": "Phiên bản Ánh Sáng của Huyết Kiếm Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BloodthirsterRadiant.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_BlueBuffRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Blue Buff",
+        "vi": "Bùa Xanh Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Blue Buff",
+        "vi": "Phiên bản Ánh Sáng của Bùa Xanh Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BlueBuffRadiant.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_BrambleVestRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Bramble Vest",
+        "vi": "Áo Choàng Gai Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Bramble Vest",
+        "vi": "Phiên bản Ánh Sáng của Áo Choàng Gai Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_BrambleVestRadiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_CrownguardRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Prismatic Crownguard",
+        "vi": "Vương Miện Hoàng Gia Kim Cương"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Prismatic Crownguard",
+        "vi": "Phiên bản Ánh Sáng của Vương Miện Hoàng Gia Kim Cương"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_CrownguardRadiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_DeathbladeRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Deathblade",
+        "vi": "Kiếm Tử Thần Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Deathblade",
+        "vi": "Phiên bản Ánh Sáng của Kiếm Tử Thần Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DeathbladeRadiant.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_DragonsClawRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Dragon's Claw",
+        "vi": "Vuốt Rồng Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Dragon's Claw",
+        "vi": "Phiên bản Ánh Sáng của Vuốt Rồng Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_DragonsClawRadiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_EdgeOfNightRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Edge of Night",
+        "vi": "Áo Choàng Bóng Tối Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Edge of Night",
+        "vi": "Phiên bản Ánh Sáng của Áo Choàng Bóng Tối Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_EdgeOfNightRadiant.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_EvenshroudRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Evenshroud",
+        "vi": "Giáp Vai Nguyệt Thần Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Evenshroud",
+        "vi": "Phiên bản Ánh Sáng của Giáp Vai Nguyệt Thần Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_EvenshroudRadiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_GargoyleStoneplate_Radiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Gargoyle Stoneplate",
+        "vi": "Thú Tượng Thạch Giáp Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Gargoyle Stoneplate",
+        "vi": "Phiên bản Ánh Sáng của Thú Tượng Thạch Giáp Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GargoyleStoneplate_Radiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_GiantSlayer_Radiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Giant Slayer",
+        "vi": "Diệt Khổng Lồ Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Giant Slayer",
+        "vi": "Phiên bản Ánh Sáng của Diệt Khổng Lồ Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GiantSlayer_Radiant.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_GuinsoosRagebladeRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Guinsoo's Rageblade",
+        "vi": "Cuồng Đao Guinsoo Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Guinsoo's Rageblade",
+        "vi": "Phiên bản Ánh Sáng của Cuồng Đao Guinsoo Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_GuinsoosRagebladeRadiant.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_HandOfJusticeRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Hand of Justice",
+        "vi": "Bàn Tay Công Lý Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Hand of Justice",
+        "vi": "Phiên bản Ánh Sáng của Bàn Tay Công Lý Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HandOfJusticeRadiant.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_HextechGunbladeRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Hextech Gunblade",
+        "vi": "Kiếm Súng Hextech Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Hextech Gunblade",
+        "vi": "Phiên bản Ánh Sáng của Kiếm Súng Hextech Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_HextechGunbladeRadiant.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_InfinityEdgeRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Infinity Edge",
+        "vi": "Vô Cực Kiếm Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Infinity Edge",
+        "vi": "Phiên bản Ánh Sáng của Vô Cực Kiếm Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_InfinityEdgeRadiant.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_IonicSparkRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Ionic Spark",
+        "vi": "Nỏ Sét Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Ionic Spark",
+        "vi": "Phiên bản Ánh Sáng của Nỏ Sét Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_IonicSparkRadiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_JeweledGauntletRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Jeweled Gauntlet",
+        "vi": "Găng Bảo Thạch Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Jeweled Gauntlet",
+        "vi": "Phiên bản Ánh Sáng của Găng Bảo Thạch Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_JeweledGauntletRadiant.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_KrakensFury_Radiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Kraken's Fury",
+        "vi": "Thịnh Nộ Thủy Quái Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Kraken's Fury",
+        "vi": "Phiên bản Ánh Sáng của Thịnh Nộ Thủy Quái Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_KrakensFury_Radiant.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_LastWhisperRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Last Whisper",
+        "vi": "Cung Xanh Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Last Whisper",
+        "vi": "Phiên bản Ánh Sáng của Cung Xanh Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_LastWhisperRadiant.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_MorellonomiconRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Morellonomicon",
+        "vi": "Quỷ Thư Morello Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Morellonomicon",
+        "vi": "Phiên bản Ánh Sáng của Quỷ Thư Morello Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_MorellonomiconRadiant.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_NashorsToothRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Nashor's Tooth",
+        "vi": "Nanh Nashor Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Nashor's Tooth",
+        "vi": "Phiên bản Ánh Sáng của Nanh Nashor Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_NashorsToothRadiant.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_ProtectorsVowRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Protector's Vow",
+        "vi": "Lời Thề Hộ Vệ Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Protector's Vow",
+        "vi": "Phiên bản Ánh Sáng của Lời Thề Hộ Vệ Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ProtectorsVowRadiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_QuicksilverRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Quicksilver",
+        "vi": "Áo Choàng Thủy Ngân Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Quicksilver",
+        "vi": "Phiên bản Ánh Sáng của Áo Choàng Thủy Ngân Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_QuicksilverRadiant.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_RabadonsDeathcap_Radiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Rabadon's Deathcap",
+        "vi": "Mũ Phù Thủy Rabadon Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Rabadon's Deathcap",
+        "vi": "Phiên bản Ánh Sáng của Mũ Phù Thủy Rabadon Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RabadonsDeathcap_Radiant.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_RadiantLuckyItemChest",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Lucky Item Chest",
+        "vi": "Rương Trang Bị Ánh Sáng May Mắn"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Lucky Item Chest",
+        "vi": "Phiên bản Ánh Sáng của Rương Trang Bị Ánh Sáng May Mắn"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RadiantLuckyItemChest.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_RedBuffRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Red Buff",
+        "vi": "Bùa Đỏ Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Red Buff",
+        "vi": "Phiên bản Ánh Sáng của Bùa Đỏ Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_RedBuffRadiant.png",
+      "roleAffinity": [
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_SpearOfShojinRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Spear of Shojin",
+        "vi": "Ngọn Giáo Shojin Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Spear of Shojin",
+        "vi": "Phiên bản Ánh Sáng của Ngọn Giáo Shojin Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpearOfShojinRadiant.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_SpiritVisage_Radiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Spirit Visage",
+        "vi": "Giáp Tâm Linh Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Spirit Visage",
+        "vi": "Phiên bản Ánh Sáng của Giáp Tâm Linh Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SpiritVisage_Radiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_SteadfastHeartRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Steadfast Heart",
+        "vi": "Trái Tim Kiên Định Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Steadfast Heart",
+        "vi": "Phiên bản Ánh Sáng của Trái Tim Kiên Định Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteadfastHeartRadiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_SteraksGageRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Sterak's Gage",
+        "vi": "Móng Vuốt Sterak Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Sterak's Gage",
+        "vi": "Phiên bản Ánh Sáng của Móng Vuốt Sterak Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SteraksGageRadiant.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_StrikersFlailRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Striker's Flail",
+        "vi": "Chùy Đoản Côn Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Striker's Flail",
+        "vi": "Phiên bản Ánh Sáng của Chùy Đoản Côn Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_StrikersFlailRadiant.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_SunfireCape_Radiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Sunfire Cape",
+        "vi": "Áo Choàng Lửa Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Sunfire Cape",
+        "vi": "Phiên bản Ánh Sáng của Áo Choàng Lửa Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_SunfireCape_Radiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    },
+    {
+      "id": "DA_ThiefsGlovesRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Thief's Gloves",
+        "vi": "Găng Đạo Tặc Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Thief's Gloves",
+        "vi": "Phiên bản Ánh Sáng của Găng Đạo Tặc Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_ThiefsGlovesRadiant.png",
+      "roleAffinity": [
+        "utility",
+        "ap",
+        "ad"
+      ]
+    },
+    {
+      "id": "DA_TitansResolve_Radiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Titan's Resolve",
+        "vi": "Quyền Năng Khổng Lồ Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Titan's Resolve",
+        "vi": "Phiên bản Ánh Sáng của Quyền Năng Khổng Lồ Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_TitansResolve_Radiant.png",
+      "roleAffinity": [
+        "fighter"
+      ]
+    },
+    {
+      "id": "DA_VoidStaffRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Void Staff",
+        "vi": "Trượng Hư Vô Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Void Staff",
+        "vi": "Phiên bản Ánh Sáng của Trượng Hư Vô Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_VoidStaffRadiant.png",
+      "roleAffinity": [
+        "ap"
+      ]
+    },
+    {
+      "id": "DA_WarmogsArmorRadiant",
+      "category": "radiant",
+      "name": {
+        "en": "Radiant Warmog's Armor",
+        "vi": "Giáp Máu Warmog Ánh Sáng"
+      },
+      "desc": {
+        "en": "Radiant upgrade of Radiant Warmog's Armor",
+        "vi": "Phiên bản Ánh Sáng của Giáp Máu Warmog Ánh Sáng"
+      },
+      "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-item/DA_WarmogsArmorRadiant.png",
+      "roleAffinity": [
+        "tank"
+      ]
+    }
+  ]
+}
