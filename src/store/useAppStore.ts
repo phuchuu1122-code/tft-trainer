@@ -9,11 +9,14 @@ interface AppState {
   activeTab: AppTab;
   referenceSubTab: RefSubTab;
   inspectItemId: string | null;
+  inspectChampId: string | null;
   setLang: (lang: Lang) => void;
   setActiveTab: (tab: AppTab) => void;
   setReferenceSubTab: (tab: RefSubTab) => void;
   setInspectItemId: (itemId: string | null) => void;
+  setInspectChampId: (champId: string | null) => void;
   openItemDetail: (itemId: string) => void;
+  openChampionDetail: (champId: string) => void;
 
   // Team Builder state
   boardUnits: BoardUnit[];
@@ -72,13 +75,23 @@ export const useAppStore = create<AppState>()(
       activeTab: 'home',
       referenceSubTab: 'unlocks',
       inspectItemId: null,
+      inspectChampId: null,
       setLang: (lang) => set({ lang }),
       setActiveTab: (activeTab) => set({ activeTab }),
       setReferenceSubTab: (referenceSubTab) => set({ referenceSubTab }),
       setInspectItemId: (inspectItemId) => set({ inspectItemId }),
+      setInspectChampId: (inspectChampId) => set({ inspectChampId }),
       openItemDetail: (itemId) =>
         set({
           inspectItemId: itemId,
+          inspectChampId: null,
+          referenceSubTab: 'items',
+          activeTab: 'reference',
+        }),
+      openChampionDetail: (champId) =>
+        set({
+          inspectChampId: champId,
+          inspectItemId: null,
           referenceSubTab: 'items',
           activeTab: 'reference',
         }),

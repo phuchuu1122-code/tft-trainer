@@ -54,7 +54,7 @@ function getInitialViewMode(): MetaViewMode {
 }
 
 export function MetaCompsPage() {
-  const { lang, loadBoardToBuilder } = useAppStore();
+  const { lang, loadBoardToBuilder, openChampionDetail, openItemDetail } = useAppStore();
   const [viewMode, setViewModeState] = useState<MetaViewMode>(getInitialViewMode);
   const [search, setSearch] = useState('');
   const [tierFilter, setTierFilter] = useState<'all' | 'S' | 'A' | 'B'>('all');
@@ -356,22 +356,42 @@ export function MetaCompsPage() {
                     if (!champ) return null;
                     return (
                       <div key={idx} className="flex flex-col items-center w-14">
-                        <ChampAvatar champion={champ} size="md" showCost showUnlockBadge />
-                        <span className="text-[10px] font-semibold text-slate-200 truncate w-full text-center mt-1">
-                          {tText(champ.name, lang)}
-                        </span>
+                        <button
+                          type="button"
+                          onClick={() => openChampionDetail(champ.id)}
+                          title={`${tText(champ.name, lang)} — ${
+                            lang === 'vi' ? 'Bấm để xem chi tiết tướng' : 'Click to view champion details'
+                          }`}
+                          className="flex flex-col items-center w-full cursor-pointer group/champ"
+                        >
+                          <div className="transition-transform group-hover/champ:scale-105">
+                            <ChampAvatar champion={champ} size="md" showCost showUnlockBadge />
+                          </div>
+                          <span className="text-[10px] font-semibold text-slate-200 group-hover/champ:text-sky-300 truncate w-full text-center mt-1 transition-colors">
+                            {tText(champ.name, lang)}
+                          </span>
+                        </button>
                         {u.items.length > 0 && (
                           <div className="flex gap-0.5 mt-0.5">
                             {u.items.map((iid, i2) => {
                               const it = getAnyItemById(iid);
                               return (
-                                <ItemIcon
+                                <button
                                   key={i2}
-                                  icon={it?.icon}
-                                  name={tText(it?.name, lang)}
-                                  size="xs"
-                                  isEmblem={it?.isEmblem}
-                                />
+                                  type="button"
+                                  onClick={() => openItemDetail(iid)}
+                                  title={`${tText(it?.name, lang)} — ${
+                                    lang === 'vi' ? 'Bấm để xem chi tiết trang bị' : 'Click to inspect item'
+                                  }`}
+                                  className="flex p-0 leading-none rounded hover:scale-125 transition cursor-pointer"
+                                >
+                                  <ItemIcon
+                                    icon={it?.icon}
+                                    name={tText(it?.name, lang)}
+                                    size="xs"
+                                    isEmblem={it?.isEmblem}
+                                  />
+                                </button>
                               );
                             })}
                           </div>
@@ -637,22 +657,42 @@ export function MetaCompsPage() {
                       if (!champ) return null;
                       return (
                         <div key={idx} className="flex flex-col items-center w-14">
-                          <ChampAvatar champion={champ} size="md" showCost showUnlockBadge />
-                          <span className="text-[10px] font-semibold text-slate-200 truncate w-full text-center mt-1">
-                            {tText(champ.name, lang)}
-                          </span>
+                          <button
+                            type="button"
+                            onClick={() => openChampionDetail(champ.id)}
+                            title={`${tText(champ.name, lang)} — ${
+                              lang === 'vi' ? 'Bấm để xem chi tiết tướng' : 'Click to view champion details'
+                            }`}
+                            className="flex flex-col items-center w-full cursor-pointer group/champ"
+                          >
+                            <div className="transition-transform group-hover/champ:scale-105">
+                              <ChampAvatar champion={champ} size="md" showCost showUnlockBadge />
+                            </div>
+                            <span className="text-[10px] font-semibold text-slate-200 group-hover/champ:text-sky-300 truncate w-full text-center mt-1 transition-colors">
+                              {tText(champ.name, lang)}
+                            </span>
+                          </button>
                           {u.items.length > 0 && (
                             <div className="flex gap-0.5 mt-0.5">
                               {u.items.map((iid, i2) => {
                                 const it = getAnyItemById(iid);
                                 return (
-                                  <ItemIcon
+                                  <button
                                     key={i2}
-                                    icon={it?.icon}
-                                    name={tText(it?.name, lang)}
-                                    size="xs"
-                                    isEmblem={it?.isEmblem}
-                                  />
+                                    type="button"
+                                    onClick={() => openItemDetail(iid)}
+                                    title={`${tText(it?.name, lang)} — ${
+                                      lang === 'vi' ? 'Bấm để xem chi tiết trang bị' : 'Click to inspect item'
+                                    }`}
+                                    className="flex p-0 leading-none rounded hover:scale-125 transition cursor-pointer"
+                                  >
+                                    <ItemIcon
+                                      icon={it?.icon}
+                                      name={tText(it?.name, lang)}
+                                      size="xs"
+                                      isEmblem={it?.isEmblem}
+                                    />
+                                  </button>
                                 );
                               })}
                             </div>

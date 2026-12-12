@@ -82,7 +82,7 @@ export function ChampAvatar({
       {hasUnlockTooltip && (
         <div
           role="tooltip"
-          className="pointer-events-none opacity-0 group-hover/unlock:opacity-100 transition-opacity duration-150 absolute bottom-full left-1/2 -translate-x-1/2 mb-2 z-50 w-52 rounded-xl border border-fuchsia-500/60 bg-slate-950/95 px-2.5 py-2 shadow-xl shadow-black/60 backdrop-blur-sm text-left"
+          className="pointer-events-none opacity-0 group-hover/unlock:opacity-100 transition-opacity duration-150 absolute bottom-full left-0 mb-2 z-50 w-52 rounded-xl border border-fuchsia-500/60 bg-slate-950/95 px-2.5 py-2 shadow-xl shadow-black/60 backdrop-blur-sm text-left"
         >
           <div className="text-[10px] font-extrabold text-fuchsia-300 flex items-center gap-1 mb-0.5">
             <span>🔓</span>
@@ -93,7 +93,7 @@ export function ChampAvatar({
             </span>
           </div>
           <p className="text-[11px] leading-snug text-slate-200 font-medium">{unlockText}</p>
-          <div className="absolute top-full left-1/2 -translate-x-1/2 -mt-px border-4 border-transparent border-t-fuchsia-500/60" />
+          <div className="absolute top-full left-5 -mt-px border-4 border-transparent border-t-fuchsia-500/60" />
         </div>
       )}
     </div>

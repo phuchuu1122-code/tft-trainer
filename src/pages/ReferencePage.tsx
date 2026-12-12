@@ -76,6 +76,8 @@ export function ReferencePage() {
     setReferenceSubTab,
     inspectItemId,
     setInspectItemId,
+    inspectChampId,
+    setInspectChampId,
     unlockedIds,
     toggleUnlocked,
     resetUnlocked,
@@ -97,7 +99,8 @@ export function ReferencePage() {
   const [selectedChampId, setSelectedChampId] = useState<string>('all');
   const inspectedItemId = inspectItemId;
   const setInspectedItemId = setInspectItemId;
-  const [inspectedChampId, setInspectedChampId] = useState<string | null>(null);
+  const inspectedChampId = inspectChampId;
+  const setInspectedChampId = setInspectChampId;
   const [itemSortDir, setItemSortDir] = useState<'desc' | 'asc'>('desc');
   const [detailSortDir, setDetailSortDir] = useState<'desc' | 'asc'>('desc');
   const [detailChampSearch, setDetailChampSearch] = useState('');
