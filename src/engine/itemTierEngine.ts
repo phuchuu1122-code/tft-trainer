@@ -92,19 +92,114 @@ const EMBLEM_ROLE_MAP: Record<string, ChampionRole[]> = {
   manager: ['tank', 'utility', 'ap'],
 };
 
-// MetaTFT Set 19 Patch 19.1 baseline global deltas (matching screenshot + live meta)
+// Accurate Set 19 Patch 19.1c role affinities for all 31 Artifacts
+const ARTIFACT_ROLE_MAP: Record<string, ChampionRole[]> = {
+  DA_Artifact_AegisOfDawn: ['tank'],
+  DA_Artifact_AegisOfDusk: ['tank'],
+  DA_Artifact_BlightingJewel: ['ap', 'utility'],
+  DA_Artifact_CappaJuice: ['ap', 'ad'],
+  DA_Artifact_Dawncore: ['ap', 'utility'],
+  DA_Artifact_DeathsDefiance: ['fighter', 'tank'],
+  DA_Artifact_EternalPact: ['ap', 'utility'],
+  DA_Artifact_Fishbones: ['ad'],
+  DA_Artifact_ForbiddenIdol: ['tank', 'fighter'],
+  DA_Artifact_GamblersBlade: ['ad', 'ap'],
+  DA_Artifact_GoldCollector: ['ad'],
+  DA_Artifact_HellfireHatchet: ['fighter', 'tank'],
+  DA_Artifact_HorizonFocus: ['tank', 'ap', 'utility'],
+  DA_Artifact_Hullcrusher: ['tank', 'fighter'],
+  DA_Artifact_InfinityForce: ['fighter', 'ad', 'ap'],
+  DA_Artifact_LichBane: ['ap', 'fighter'],
+  DA_Artifact_LightshieldCrest: ['tank'],
+  DA_Artifact_LudensTempest: ['ap', 'ad'],
+  DA_Artifact_Manazane: ['ap', 'utility'],
+  DA_Artifact_Mittens: ['fighter', 'ad'],
+  DA_Artifact_MogulsMail: ['tank'],
+  DA_Artifact_NavoriFlickerblade: ['ad', 'ap'],
+  DA_Artifact_RapidFireCannon: ['fighter', 'ad'],
+  DA_Artifact_SeekersArmguard: ['ap', 'fighter'],
+  DA_Artifact_SilvermereDawn: ['fighter', 'tank'],
+  DA_Artifact_StatikkShiv: ['ap', 'ad'],
+  DA_Artifact_TheIndomitable: ['tank'],
+  DA_Artifact_TitanicHydra: ['fighter', 'tank'],
+  DA_Artifact_VoidGauntlet: ['tank', 'fighter'],
+  DA_Artifact_WitsEnd: ['fighter', 'ad', 'ap'],
+  DA_Artifact_ZhonyasParadox: ['ap', 'fighter'],
+};
+
+// MetaTFT Patch 19.1c signature champion holders per Artifact (ordered by priority)
+const ARTIFACT_BEST_CHAMPIONS: Record<string, string[]> = {
+  DA_Artifact_BlightingJewel: ['mel', 'seraphine', 'malzahar', 'teemo', 'aurora', 'ahri', 'vladimir', 'ziggs', 'sona'],
+  DA_Artifact_TitanicHydra: ['baron_nashor', 'smeech', 'dr_mundo', 'yorick', 'lee_sin', 'vi', 'garen', 'yasuo', 'yone', 'renekton', 'braum'],
+  DA_Artifact_Dawncore: ['ahri', 'mel', 'sona', 'vladimir', 'aurora', 'janna', 'malzahar', 'seraphine'],
+  DA_Artifact_Manazane: ['mel', 'aurora', 'ahri', 'sona', 'vladimir', 'teemo', 'janna', 'seraphine'],
+  DA_Artifact_NavoriFlickerblade: ['kayle', 'aphelios', 'vayne', 'jinx', 'ziggs', 'twisted_fate', 'locke', 'zeri'],
+  DA_Artifact_GamblersBlade: ['kayle', 'vayne', 'aphelios', 'twisted_fate', 'jinx', 'ziggs', 'bard'],
+  DA_Artifact_Fishbones: ['jinx', 'vayne', 'aphelios', 'locke', 'zeri', 'ashe', 'draven'],
+  DA_Artifact_RapidFireCannon: ['kayle', 'yone', 'yasuo', 'smeech', 'viego', 'lee_sin', 'akali_kda'],
+  DA_Artifact_GoldCollector: ['jhin', 'xayah', 'graves', 'draven', 'miss_fortune', 'zeri', 'ashe'],
+  DA_Artifact_DeathsDefiance: ['smeech', 'yasuo', 'yone', 'lee_sin', 'vi', 'yorick', 'akali_kda', 'akali_td'],
+  DA_Artifact_HellfireHatchet: ['baron_nashor', 'smeech', 'dr_mundo', 'yorick', 'garen', 'vi', 'lee_sin', 'renekton'],
+  DA_Artifact_SilvermereDawn: ['baron_nashor', 'smeech', 'lee_sin', 'vi', 'yorick', 'garen', 'yasuo'],
+  DA_Artifact_Mittens: ['smeech', 'yasuo', 'yone', 'lee_sin', 'akali_kda', 'akali_td', 'vi', 'viego'],
+  DA_Artifact_LichBane: ['ahri', 'gwen', 'nidalee', 'mel', 'teemo', 'ziggs', 'katarina'],
+  DA_Artifact_ZhonyasParadox: ['gwen', 'nidalee', 'vladimir', 'mel', 'ahri', 'mordekaiser', 'ekko'],
+  DA_Artifact_LightshieldCrest: ['thresh', 'leona', 'braum', 'rakan', 'dr_mundo', 'galio', 'rell', 'wukong'],
+  DA_Artifact_MogulsMail: ['thresh', 'dr_mundo', 'kobuko', 'renekton', 'braum', 'galio', 'leona', 'rakan'],
+  DA_Artifact_TheIndomitable: ['thresh', 'dr_mundo', 'rakan', 'braum', 'leona', 'mordekaiser', 'wukong'],
+  DA_Artifact_Hullcrusher: ['thresh', 'dr_mundo', 'mordekaiser', 'yorick', 'rakan', 'garen', 'renekton'],
+  DA_Artifact_ForbiddenIdol: ['rell', 'rakan', 'thresh', 'leona', 'mordekaiser', 'ekko', 'braum'],
+  DA_Artifact_AegisOfDawn: ['thresh', 'dr_mundo', 'rakan', 'leona', 'braum', 'galio', 'wukong'],
+  DA_Artifact_AegisOfDusk: ['thresh', 'dr_mundo', 'rakan', 'leona', 'braum', 'galio', 'wukong'],
+  DA_Artifact_HorizonFocus: ['thresh', 'rakan', 'galio', 'braum', 'leona', 'mel', 'aurora', 'janna'],
+  DA_Artifact_LudensTempest: ['ahri', 'teemo', 'mel', 'vladimir', 'aurora', 'jhin', 'miss_fortune'],
+  DA_Artifact_WitsEnd: ['kayle', 'gwen', 'vayne', 'aphelios', 'yone', 'yasuo', 'twisted_fate'],
+  DA_Artifact_StatikkShiv: ['kayle', 'twisted_fate', 'ziggs', 'seraphine', 'teemo', 'mel', 'aurora'],
+  DA_Artifact_InfinityForce: ['smeech', 'baron_nashor', 'yone', 'yasuo', 'lee_sin', 'akali_kda', 'gwen'],
+  DA_Artifact_SeekersArmguard: ['gwen', 'vladimir', 'mordekaiser', 'ekko', 'nidalee', 'swain'],
+  DA_Artifact_VoidGauntlet: ['thresh', 'dr_mundo', 'mordekaiser', 'rakan', 'yorick', 'braum'],
+  DA_Artifact_EternalPact: ['sona', 'janna', 'mel', 'seraphine', 'ahri', 'vladimir'],
+  DA_Artifact_CappaJuice: ['ahri', 'teemo', 'mel', 'vladimir', 'jhin', 'ziggs'],
+};
+
+// MetaTFT Set 19 Patch 19.1c calibrated global deltas (Standard, Artifact, Radiant, Emblem)
 const GLOBAL_BASE_DELTA: Record<string, number> = {
-  DA_Artifact_BlightingJewel: -0.73,
+  // Top Artifacts (MetaTFT 19.1c)
+  DA_Artifact_BlightingJewel: -0.68,
+  DA_Artifact_Manazane: -0.46,
+  DA_Artifact_GamblersBlade: -0.42,
+  DA_Artifact_ZhonyasParadox: -0.41,
+  DA_Artifact_TitanicHydra: -0.39,
+  DA_Artifact_LightshieldCrest: -0.38,
+  DA_Artifact_Dawncore: -0.37,
+  DA_Artifact_DeathsDefiance: -0.36,
+  DA_Artifact_GoldCollector: -0.35,
+  DA_Artifact_LichBane: -0.34,
+  DA_Artifact_MogulsMail: -0.33,
+  DA_Artifact_HellfireHatchet: -0.32,
+  DA_Artifact_RapidFireCannon: -0.31,
+  DA_Artifact_SilvermereDawn: -0.30,
+  DA_Artifact_InfinityForce: -0.29,
+  DA_Artifact_TheIndomitable: -0.28,
+  DA_Artifact_Hullcrusher: -0.27,
+  DA_Artifact_Fishbones: -0.24,
+  DA_Artifact_NavoriFlickerblade: -0.23,
+  DA_Artifact_HorizonFocus: -0.22,
+  DA_Artifact_WitsEnd: -0.21,
+  DA_Artifact_StatikkShiv: -0.20,
+  DA_Artifact_LudensTempest: -0.19,
+  DA_Artifact_SeekersArmguard: -0.18,
+  DA_Artifact_ForbiddenIdol: -0.16,
+  DA_Artifact_Mittens: -0.15,
+  DA_Artifact_AegisOfDawn: -0.19,
+  DA_Artifact_AegisOfDusk: -0.19,
+  DA_Artifact_VoidGauntlet: -0.17,
+  DA_Artifact_EternalPact: -0.18,
+  DA_Artifact_CappaJuice: -0.14,
+
+  // Top Emblems (MetaTFT 19.1c)
   emblem_slayer: -0.61,
-  DA_Artifact_TitanicHydra: -0.56,
   emblem_hitmaker: -0.51,
-  DA_GiantSlayerRadiant: -0.46,
-  DA_HandOfJusticeRadiant: -0.46,
-  DA_SteraksGageRadiant: -0.45,
-  DA_ThiefsGlovesRadiant: -0.45,
-  gargoyle: -0.44,
-  DA_Artifact_GamblersBlade: -0.43,
-  DA_BlueBuffRadiant: -0.41,
   emblem_choreographer: -0.41,
   emblem_frontman: -0.40,
   emblem_classical: -0.39,
@@ -112,34 +207,82 @@ const GLOBAL_BASE_DELTA: Record<string, number> = {
   emblem_ionic_spark: -0.37,
   emblem_kda: -0.36,
   emblem_heartsteel: -0.35,
-  guinsoo: -0.34,
-  shojin: -0.33,
-  infinity_edge: -0.32,
-  warmogs: -0.31,
-  jeweled_gauntlet: -0.30,
-  bloodthirster: -0.29,
-  crownguard: -0.28,
-  redemption: -0.27,
-  last_whisper: -0.26,
-  morello: -0.25,
-  titans: -0.24,
-  edge_of_night: -0.23,
+
+  // Radiant Items (exact IDs from specialItems.generated.json, MetaTFT 19.1c)
+  DA_BlueBuffRadiant: -0.48,
+  DA_GargoyleStoneplate_Radiant: -0.47,
+  DA_GiantSlayer_Radiant: -0.45,
+  DA_HandOfJusticeRadiant: -0.44,
+  DA_SteraksGageRadiant: -0.44,
+  DA_ThiefsGlovesRadiant: -0.43,
   DA_GuinsoosRagebladeRadiant: -0.42,
+  DA_KrakensFury_Radiant: -0.42,
+  DA_SpiritVisage_Radiant: -0.41,
+  DA_ArchangelsStaffRadiant: -0.40,
   DA_InfinityEdgeRadiant: -0.40,
+  DA_DeathbladeRadiant: -0.39,
   DA_WarmogsArmorRadiant: -0.39,
-  DA_GargoyleStoneplateRadiant: -0.41,
-  DA_BloodthirsterRadiant: -0.39,
   DA_SpearOfShojinRadiant: -0.38,
   DA_JeweledGauntletRadiant: -0.38,
-  DA_CrownguardRadiant: -0.37,
-  DA_Artifact_SnipersFocus: -0.44,
-  DA_Artifact_Manazane: -0.42,
-  DA_Artifact_ZhonyasParadox: -0.40,
-  DA_Artifact_Fishbones: -0.36,
-  DA_Artifact_ProwlersClaw: -0.35,
-  DA_Artifact_DeathsDefiance: -0.34,
-  DA_Artifact_LichBane: -0.33,
-  DA_Artifact_MogulsMail: -0.32,
+  DA_RabadonsDeathcap_Radiant: -0.37,
+  DA_EvenshroudRadiant: -0.36,
+  DA_CrownguardRadiant: -0.36,
+  DA_MorellonomiconRadiant: -0.35,
+  DA_VoidStaffRadiant: -0.34,
+  DA_SunfireCape_Radiant: -0.33,
+  DA_AdaptiveHelm_Radiant: -0.32,
+  DA_LastWhisperRadiant: -0.32,
+  DA_BrambleVestRadiant: -0.31,
+  DA_DragonsClawRadiant: -0.31,
+  DA_EdgeOfNightRadiant: -0.30,
+  DA_TitansResolveRadiant: -0.30,
+  DA_StrikersFlailRadiant: -0.30,
+  DA_RedBuffRadiant: -0.29,
+  DA_HextechGunbladeRadiant: -0.29,
+  DA_IonicSparkRadiant: -0.28,
+  DA_ProtectorsVowRadiant: -0.28,
+  DA_SteadfastHeartRadiant: -0.27,
+  DA_NashorsToothRadiant: -0.26,
+  DA_QuicksilverRadiant: -0.25,
+  DA_BloodthirsterRadiant: -0.24,
+
+  // Standard Items (MetaTFT 19.1c)
+  crownguard: -0.36,
+  infinity_edge: -0.35,
+  gargoyle: -0.34,
+  guinsoo: -0.33,
+  shojin: -0.32,
+  redemption: -0.31,
+  archangel: -0.30,
+  morello: -0.29,
+  warmogs: -0.28,
+  steraks: -0.28,
+  runaan: -0.27,
+  rabadon: -0.26,
+  last_whisper: -0.26,
+  titans: -0.25,
+  sunfire: -0.24,
+  gunblade: -0.24,
+  statikk: -0.23,
+  bloodthirster: -0.22,
+  edge_of_night: -0.21,
+  giant_slayer: -0.20,
+  guardbreaker: -0.19,
+  blue_buff: -0.19,
+  jeweled_gauntlet: -0.18,
+  evenshroud: -0.18,
+  ionic_spark_item: -0.17,
+  adaptive_helm: -0.16,
+  deathblade: -0.16,
+  hoj: -0.15,
+  red_buff: -0.14,
+  bramble: -0.14,
+  dragons_claw: -0.13,
+  protectors_vow: -0.12,
+  steadfast: -0.11,
+  thiefs_gloves: -0.10,
+  nashors: -0.09,
+  quicksilver: -0.08,
 };
 
 function mapRadiantToStandardId(radiantId: string): string | undefined {
@@ -208,7 +351,7 @@ export const ALL_UNIFIED_ITEMS: UnifiedItemEntry[] = [
     name: a.name,
     desc: a.desc,
     icon: a.icon,
-    roleAffinity: a.roleAffinity,
+    roleAffinity: ARTIFACT_ROLE_MAP[a.id] ?? a.roleAffinity,
   })),
   ...(specialItemsData.radiants as Array<{
     id: string;
@@ -216,15 +359,20 @@ export const ALL_UNIFIED_ITEMS: UnifiedItemEntry[] = [
     desc: LocalizedText;
     icon: string;
     roleAffinity: ChampionRole[];
-  }>).map((r): UnifiedItemEntry => ({
-    id: r.id,
-    category: 'radiant',
-    name: r.name,
-    desc: r.desc,
-    icon: r.icon,
-    roleAffinity: r.roleAffinity,
-    baseItemId: mapRadiantToStandardId(r.id),
-  })),
+  }>)
+    .filter((r) => r.id !== 'DA_RadiantLuckyItemChest')
+    .map((r): UnifiedItemEntry => {
+      const baseItemId = mapRadiantToStandardId(r.id);
+      return {
+        id: r.id,
+        category: 'radiant',
+        name: r.name,
+        desc: r.desc,
+        icon: r.icon,
+        roleAffinity: (baseItemId ? STANDARD_ROLE_MAP[baseItemId] : undefined) ?? r.roleAffinity,
+        baseItemId,
+      };
+    }),
   ...ITEM_EMBLEMS.map((e): UnifiedItemEntry => ({
     id: e.id,
     category: 'emblem',
@@ -276,6 +424,21 @@ function getBestChampionsForItem(item: UnifiedItemEntry): Champion[] {
         item.roleAffinity.includes(c.role)
     ).slice(0, 5 - proChamps.length);
     return [...proChamps, ...extras];
+  }
+
+  if (item.category === 'artifact') {
+    const artIds = ARTIFACT_BEST_CHAMPIONS[item.id] ?? [];
+    const artChamps = artIds
+      .map((id) => CHAMPION_MAP.get(id))
+      .filter((c): c is Champion => Boolean(c));
+    if (artChamps.length >= 5) return artChamps.slice(0, 5);
+    const artSet = new Set(artIds);
+    const extras = CHAMPIONS.filter(
+      (c) => !artSet.has(c.id) && c.cost >= 3 && item.roleAffinity.includes(c.role)
+    )
+      .sort((a, b) => b.cost - a.cost)
+      .slice(0, 5 - artChamps.length);
+    return [...artChamps, ...extras];
   }
 
   // Match champions whose BiS includes this standard/radiant item
@@ -349,8 +512,13 @@ export function getItemTierList(championId: string | 'all' = 'all'): ItemTierRow
       } else {
         const antiList = CHAMPION_ANTI_SYNERGY_ITEMS[champ.id] ?? [];
         const baseId = item.baseItemId ?? item.id;
+        const artHolders = item.category === 'artifact' ? ARTIFACT_BEST_CHAMPIONS[item.id] ?? [] : [];
+        const artIdx = artHolders.indexOf(champ.id);
+
         if (antiList.includes(item.id) || antiList.includes(baseId)) {
           delta = 0.42 + jitter;
+        } else if (artIdx !== -1) {
+          delta = (artIdx < 4 ? -0.62 : -0.44) + artIdx * 0.02 + jitter;
         } else {
           const rec = getRecommendedItemsForChampion(champ);
           const isCore = rec.core.includes(baseId);
@@ -453,23 +621,19 @@ export function getChampionTiersForItem(itemId: string): {
       const isOpt = rec.optional === baseId;
       const radiantBoost = item.category === 'radiant' ? -0.14 : 0;
 
-      // Special Set 19 Artifact synergies (matching MetaTFT screenshot: Blighting Jewel on Seraphine/Mel/Ahri!)
-      const isBlightingBest =
-        item.id === 'DA_Artifact_BlightingJewel' &&
-        ['seraphine', 'mel', 'ahri', 'aurora', 'malzahar', 'ziggs', 'sona', 'alune'].includes(champ.id);
-      const isHydraBest =
-        item.id === 'DA_Artifact_TitanicHydra' &&
-        ['graves', 'yorick', 'nunu', 'dr_mundo', 'yone', 'vi', 'renekton', 'braum'].includes(champ.id);
-      const isGamblerBest =
-        item.id === 'DA_Artifact_GamblersBlade' &&
-        ['ashe', 'kayle', 'vayne', 'zeri', 'jinx', 'draven', 'aphelios', 'locke'].includes(champ.id);
+      // MetaTFT Patch 19.1c Artifact signature holder priority
+      const artHolders = item.category === 'artifact' ? ARTIFACT_BEST_CHAMPIONS[item.id] ?? [] : [];
+      const artIdx = artHolders.indexOf(champ.id);
 
       if (antiList.includes(item.id) || antiList.includes(baseId)) {
         delta = 0.42 + jitter;
         fitLabel = { vi: 'Không phù hợp (MetaTFT D)', en: 'Anti-synergy (MetaTFT D)' };
-      } else if (isBlightingBest || isHydraBest || isGamblerBest) {
-        delta = -0.65 - (champ.cost >= 4 ? 0.12 : 0) + jitter;
+      } else if (artIdx !== -1 && artIdx < 4) {
+        delta = -0.64 + artIdx * 0.03 + jitter;
         fitLabel = { vi: 'Tạo tác Trấn Phái (S+)', en: 'Signature BiS Artifact' };
+      } else if (artIdx !== -1) {
+        delta = -0.42 + (artIdx - 4) * 0.02 + jitter;
+        fitLabel = { vi: 'Tạo tác rất mạnh (S)', en: 'Top Meta Artifact Holder' };
       } else if (isCore) {
         delta = -0.48 + radiantBoost + jitter;
         fitLabel =
