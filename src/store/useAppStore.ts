@@ -2,7 +2,7 @@ import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import type { AppTab, BoardUnit, Lang, SavedBoard } from '../types/tft';
 
-export type RefSubTab = 'unlocks' | 'items' | 'traits' | 'odds';
+export type RefSubTab = 'champions' | 'items' | 'traits' | 'odds';
 
 interface AppState {
   lang: Lang;
@@ -73,7 +73,7 @@ export const useAppStore = create<AppState>()(
     (set, get) => ({
       lang: 'vi',
       activeTab: 'home',
-      referenceSubTab: 'unlocks',
+      referenceSubTab: 'champions',
       inspectItemId: null,
       inspectChampId: null,
       setLang: (lang) => set({ lang }),

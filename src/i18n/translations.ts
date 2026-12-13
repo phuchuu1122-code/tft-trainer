@@ -63,9 +63,9 @@ export const UI_STRINGS = {
     emptySaved: { vi: 'Chưa có đội hình nào được lưu.', en: 'No saved boards yet.' },
   },
   reference: {
-    title: { vi: 'Tra cứu Mùa 19 & Unlock Tracker', en: 'Set 19 Reference & Unlock Tracker' },
+    title: { vi: 'Tra cứu Mùa 19', en: 'Set 19 Reference' },
     tabs: {
-      unlocks: { vi: 'Unlock Tracker (32)', en: 'Unlock Tracker (32)' },
+      champions: { vi: 'Tướng (94)', en: 'Champions (94)' },
       items: { vi: 'Trang bị & Tier', en: 'Items & Tier List' },
       traits: { vi: 'Tộc / Hệ', en: 'Traits' },
       odds: { vi: 'Tỷ lệ Roll', en: 'Roll Odds' },

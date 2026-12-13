@@ -21,7 +21,9 @@ import {
   TRAITS,
   TRAIT_MAP,
   UNLOCKABLE_CHAMPIONS,
+  getAnyItemById,
 } from '../data/set19';
+import { getRecommendedItemsForChampion } from '../data/set19/recommendedItems';
 import {
   ALL_UNIFIED_ITEMS,
   getChampionTiersForItem,
@@ -83,16 +85,21 @@ export function ReferencePage() {
     resetUnlocked,
   } = useAppStore();
 
-  // Safely handle legacy persisted 'comps' tab value
+  // Safely handle legacy persisted 'unlocks' or 'comps' tab value
   const subTab: RefSubTab =
-    referenceSubTab === 'unlocks' ||
+    referenceSubTab === 'champions' ||
     referenceSubTab === 'items' ||
     referenceSubTab === 'traits' ||
     referenceSubTab === 'odds'
       ? referenceSubTab
-      : 'items';
+      : 'champions';
 
-  const [unlockSearch, setUnlockSearch] = useState('');
+  // Champions + Unlock Tracker unified filters
+  const [champSearch, setChampSearch] = useState('');
+  const [champUnlockOnly, setChampUnlockOnly] = useState(false);
+  const [champCostFilter, setChampCostFilter] = useState<number | 'all'>('all');
+  const [champTraitFilter, setChampTraitFilter] = useState<string>('all');
+  const [champRoleFilter, setChampRoleFilter] = useState<'all' | 'tank' | 'ad' | 'ap' | 'fighter' | 'utility'>('all');
   const [unlockCat, setUnlockCat] = useState<'all' | 'flexible' | 'capstone' | 'chase'>('all');
 
   // Item Tier List filters & inspected item/champion detail (synced with global store)
@@ -112,10 +119,14 @@ export function ReferencePage() {
 
   const [traitSearch, setTraitSearch] = useState('');
 
-  const filteredUnlocks = useMemo(() => {
-    const q = unlockSearch.trim().toLowerCase();
-    return UNLOCKABLE_CHAMPIONS.filter((c) => {
-      if (unlockCat !== 'all' && c.unlockCategory !== unlockCat) return false;
+  const filteredChampions = useMemo(() => {
+    const q = champSearch.trim().toLowerCase();
+    return CHAMPIONS.filter((c) => {
+      if (champUnlockOnly && !c.isUnlockable) return false;
+      if (champUnlockOnly && unlockCat !== 'all' && c.unlockCategory !== unlockCat) return false;
+      if (champCostFilter !== 'all' && c.cost !== champCostFilter) return false;
+      if (champTraitFilter !== 'all' && !c.traits.includes(champTraitFilter)) return false;
+      if (champRoleFilter !== 'all' && c.role !== champRoleFilter) return false;
       if (!q) return true;
       return (
         c.name.en.toLowerCase().includes(q) ||
@@ -127,8 +138,8 @@ export function ReferencePage() {
           return tr && (tr.name.en.toLowerCase().includes(q) || tr.name.vi.toLowerCase().includes(q));
         })
       );
-    });
-  }, [unlockSearch, unlockCat]);
+    }).sort((a, b) => a.cost - b.cost || a.name.en.localeCompare(b.name.en));
+  }, [champSearch, champUnlockOnly, unlockCat, champCostFilter, champTraitFilter, champRoleFilter]);
 
   const itemTierRows = useMemo(() => {
     const TIER_ORD: Record<AugmentMetaTier, number> = { S: 0, A: 1, B: 2, C: 3, D: 4 };
@@ -205,7 +216,7 @@ export function ReferencePage() {
   const selectedChampionObj =
     selectedChampId !== 'all' ? CHAMPION_MAP.get(selectedChampId) : undefined;
 
-  const tabs: RefSubTab[] = ['unlocks', 'items', 'traits', 'odds'];
+  const tabs: RefSubTab[] = ['champions', 'items', 'traits', 'odds'];
 
   if (inspectedChampId) {
     return (
@@ -247,83 +258,223 @@ export function ReferencePage() {
         ))}
       </div>
 
-      {/* ================= TAB 1: UNLOCK TRACKER ================= */}
-      {subTab === 'unlocks' && (
+      {/* ================= TAB 1: CHAMPIONS (+ UNLOCK TRACKER FILTER) ================= */}
+      {subTab === 'champions' && (
         <div className="space-y-4">
-          <div className="rounded-2xl border border-fuchsia-500/30 bg-fuchsia-950/20 p-4 flex flex-wrap items-center justify-between gap-3">
-            <div>
-              <div className="text-xs text-fuchsia-300 font-semibold">
-                {tText(UI_STRINGS.reference.unlockedCount, lang)}
-              </div>
-              <div className="text-2xl font-black text-white">
-                {unlockedIds.length} / {UNLOCKABLE_CHAMPIONS.length}
-              </div>
-            </div>
-            <div className="flex flex-wrap items-center gap-2">
-              <div className="relative">
+          {/* Unified Filter Card */}
+          <div className="rounded-2xl border border-slate-800 bg-slate-900/70 p-4 space-y-3">
+            {/* Top row: Search + All vs Unlock Tracker toggle */}
+            <div className="flex flex-wrap items-center justify-between gap-2.5">
+              <div className="relative flex-1 min-w-[200px] max-w-sm">
                 <Search className="w-3.5 h-3.5 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2" />
                 <input
-                  value={unlockSearch}
-                  onChange={(e) => setUnlockSearch(e.target.value)}
-                  placeholder={tText(UI_STRINGS.builder.searchChamp, lang)}
-                  className="pl-8 pr-3 py-1.5 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-100 focus:outline-none focus:border-fuchsia-500"
+                  value={champSearch}
+                  onChange={(e) => setChampSearch(e.target.value)}
+                  placeholder={
+                    lang === 'vi'
+                      ? 'Tìm tướng, tộc/hệ hoặc cách mở khóa...'
+                      : 'Search champion, trait, or unlock condition...'
+                  }
+                  className="w-full pl-8 pr-3 py-1.5 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-100 focus:outline-none focus:border-sky-500"
                 />
               </div>
-              <select
-                value={unlockCat}
-                onChange={(e) => setUnlockCat(e.target.value as typeof unlockCat)}
-                className="px-2.5 py-1.5 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-200"
-              >
-                <option value="all">{lang === 'vi' ? 'Tất cả loại' : 'All Categories'}</option>
-                <option value="flexible">Flexible (1–4★)</option>
-                <option value="capstone">Capstone (5-Cost)</option>
-                <option value="chase">Chase (7-Cost)</option>
-              </select>
-              <button
-                onClick={resetUnlocked}
-                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 cursor-pointer"
-              >
-                <RotateCcw className="w-3.5 h-3.5" />
-                <span>{tText(UI_STRINGS.reference.resetMatch, lang)}</span>
-              </button>
+
+              <div className="flex flex-wrap items-center gap-1.5">
+                <button
+                  type="button"
+                  onClick={() => setChampUnlockOnly(false)}
+                  className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                    !champUnlockOnly
+                      ? 'bg-sky-600 border-sky-400 text-white shadow-sm'
+                      : 'bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600'
+                  }`}
+                >
+                  {lang === 'vi' ? `Tất cả tướng (${CHAMPIONS.length})` : `All Champions (${CHAMPIONS.length})`}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setChampUnlockOnly(true)}
+                  className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-bold border transition cursor-pointer ${
+                    champUnlockOnly
+                      ? 'bg-fuchsia-600 border-fuchsia-400 text-white shadow-sm'
+                      : 'bg-slate-950 border-slate-800 text-fuchsia-300 hover:border-fuchsia-500/50'
+                  }`}
+                >
+                  <span>🔓 Unlock Tracker</span>
+                  <span
+                    className={`px-1.5 py-0.5 rounded text-[10px] font-black ${
+                      champUnlockOnly ? 'bg-white/20 text-white' : 'bg-fuchsia-500/20 text-fuchsia-200'
+                    }`}
+                  >
+                    {unlockedIds.length}/{UNLOCKABLE_CHAMPIONS.length}
+                  </span>
+                </button>
+              </div>
             </div>
+
+            {/* Second row: Cost + Trait + Role filters */}
+            <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-800/80">
+              {/* Cost pills */}
+              <div className="flex flex-wrap items-center gap-1 bg-slate-950 p-1 rounded-xl border border-slate-800">
+                {(['all', 1, 2, 3, 4, 5, 7] as const).map((cost) => (
+                  <button
+                    key={String(cost)}
+                    type="button"
+                    onClick={() => setChampCostFilter(cost)}
+                    className={`px-2 py-1 rounded-lg text-[11px] font-bold cursor-pointer transition ${
+                      champCostFilter === cost
+                        ? 'bg-amber-500 text-slate-950'
+                        : 'text-slate-400 hover:text-white'
+                    }`}
+                  >
+                    {cost === 'all' ? (lang === 'vi' ? 'Mọi giá' : 'All') : `${cost}v`}
+                  </button>
+                ))}
+              </div>
+
+              {/* Trait dropdown */}
+              <select
+                value={champTraitFilter}
+                onChange={(e) => setChampTraitFilter(e.target.value)}
+                className="px-2.5 py-1.5 rounded-xl bg-slate-950 border border-slate-800 text-xs font-semibold text-slate-200 focus:outline-none focus:border-sky-500 cursor-pointer"
+              >
+                <option value="all">{tText(UI_STRINGS.builder.allTraits, lang)}</option>
+                {[...TRAITS]
+                  .sort((a, b) => tText(a.name, lang).localeCompare(tText(b.name, lang)))
+                  .map((tr) => (
+                    <option key={tr.id} value={tr.id}>
+                      {tText(tr.name, lang)}
+                    </option>
+                  ))}
+              </select>
+
+              {/* Role pills */}
+              <div className="flex flex-wrap items-center gap-1 bg-slate-950 p-1 rounded-xl border border-slate-800">
+                {(
+                  [
+                    { id: 'all', label: lang === 'vi' ? 'Mọi vai trò' : 'All Roles' },
+                    { id: 'tank', label: 'Tank' },
+                    { id: 'ad', label: 'AD' },
+                    { id: 'ap', label: 'AP' },
+                    { id: 'fighter', label: 'Fighter' },
+                    { id: 'utility', label: 'Utility' },
+                  ] as const
+                ).map((r) => (
+                  <button
+                    key={r.id}
+                    type="button"
+                    onClick={() => setChampRoleFilter(r.id)}
+                    className={`px-2 py-1 rounded-lg text-[11px] font-bold cursor-pointer transition ${
+                      champRoleFilter === r.id
+                        ? 'bg-sky-600 text-white'
+                        : 'text-slate-400 hover:text-white'
+                    }`}
+                  >
+                    {r.label}
+                  </button>
+                ))}
+              </div>
+
+              {(champSearch || champCostFilter !== 'all' || champTraitFilter !== 'all' || champRoleFilter !== 'all' || champUnlockOnly) && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setChampSearch('');
+                    setChampCostFilter('all');
+                    setChampTraitFilter('all');
+                    setChampRoleFilter('all');
+                    setChampUnlockOnly(false);
+                    setUnlockCat('all');
+                  }}
+                  className="ml-auto inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-[11px] font-bold text-slate-300 cursor-pointer"
+                >
+                  <X className="w-3 h-3" />
+                  <span>{lang === 'vi' ? 'Xóa lọc' : 'Clear'}</span>
+                </button>
+              )}
+            </div>
+
+            {/* Unlock Tracker progress bar & category filter (shown when Unlock Tracker filter is ON) */}
+            {champUnlockOnly && (
+              <div className="rounded-xl border border-fuchsia-500/30 bg-fuchsia-950/20 p-3 flex flex-wrap items-center justify-between gap-3">
+                <div className="flex items-center gap-3">
+                  <div>
+                    <div className="text-[11px] text-fuchsia-300 font-semibold">
+                      {tText(UI_STRINGS.reference.unlockedCount, lang)}
+                    </div>
+                    <div className="text-lg font-black text-white leading-tight">
+                      {unlockedIds.length} / {UNLOCKABLE_CHAMPIONS.length}
+                    </div>
+                  </div>
+                </div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <select
+                    value={unlockCat}
+                    onChange={(e) => setUnlockCat(e.target.value as typeof unlockCat)}
+                    className="px-2.5 py-1.5 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-200 cursor-pointer"
+                  >
+                    <option value="all">{lang === 'vi' ? 'Tất cả loại mở khóa' : 'All Unlock Categories'}</option>
+                    <option value="flexible">Flexible (1–4★)</option>
+                    <option value="capstone">Capstone (5-Cost)</option>
+                    <option value="chase">Chase (7-Cost)</option>
+                  </select>
+                  <button
+                    type="button"
+                    onClick={resetUnlocked}
+                    className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-bold text-slate-200 cursor-pointer"
+                  >
+                    <RotateCcw className="w-3.5 h-3.5" />
+                    <span>{tText(UI_STRINGS.reference.resetMatch, lang)}</span>
+                  </button>
+                </div>
+              </div>
+            )}
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-            {filteredUnlocks.map((champ) => {
-              const isDone = unlockedIds.includes(champ.id);
+          {/* Count header */}
+          <div className="text-xs text-slate-400 font-semibold px-1">
+            {lang === 'vi'
+              ? `Hiển thị ${filteredChampions.length} / ${champUnlockOnly ? UNLOCKABLE_CHAMPIONS.length : CHAMPIONS.length} tướng — bấm vào tướng để xem Lối chơi & Build chi tiết.`
+              : `Showing ${filteredChampions.length} / ${champUnlockOnly ? UNLOCKABLE_CHAMPIONS.length : CHAMPIONS.length} champions — click any champion for Builds & Positioning.`}
+          </div>
+
+          {/* Champions Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+            {filteredChampions.map((champ) => {
+              const isDone = champ.isUnlockable && unlockedIds.includes(champ.id);
+              const rec = getRecommendedItemsForChampion(champ);
+              const recItems = [...rec.core, rec.optional].map((id) => getAnyItemById(id));
+
               return (
                 <div
                   key={champ.id}
-                  onClick={() => toggleUnlocked(champ.id)}
-                  className={`text-left rounded-xl border p-3.5 flex items-start gap-3 transition cursor-pointer ${
+                  onClick={() => setInspectedChampId(champ.id)}
+                  className={`cv-card text-left rounded-xl border p-3.5 flex items-start gap-3 transition cursor-pointer group/ccard ${
                     isDone
-                      ? 'bg-emerald-950/30 border-emerald-500/50'
-                      : 'bg-slate-900/70 border-slate-800 hover:border-fuchsia-500/40'
+                      ? 'bg-emerald-950/25 border-emerald-500/50 hover:border-emerald-400'
+                      : 'bg-slate-900/75 border-slate-800 hover:border-sky-500/60'
                   }`}
                 >
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      setInspectedChampId(champ.id);
-                    }}
-                    title={`${tText(champ.name, lang)} — ${
-                      lang === 'vi' ? 'Bấm để xem chi tiết tướng' : 'Click to view champion details'
-                    }`}
-                    className="shrink-0 rounded-lg hover:scale-105 transition-transform cursor-pointer"
-                  >
-                    <ChampAvatar champion={champ} size="md" showCost />
-                  </button>
+                  <div className="shrink-0 transition-transform group-hover/ccard:scale-105">
+                    <ChampAvatar champion={champ} size="md" showCost showUnlockBadge />
+                  </div>
+
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between gap-2">
-                      <div className="flex items-center gap-2 min-w-0">
-                        <span className={`font-bold text-sm truncate ${isDone ? 'text-emerald-300 line-through' : 'text-white'}`}>
+                      <div className="flex items-center gap-1.5 min-w-0">
+                        <span
+                          className={`font-extrabold text-sm truncate group-hover/ccard:text-sky-300 transition-colors ${
+                            isDone ? 'text-emerald-300 line-through' : 'text-white'
+                          }`}
+                        >
                           {tText(champ.name, lang)}
+                        </span>
+                        <span className="text-[10px] font-bold uppercase px-1.5 py-0.5 rounded bg-slate-800 text-slate-300 shrink-0">
+                          {champ.role}
                         </span>
                         {champ.unlockCategory && (
                           <span
-                            className={`text-[10px] font-bold uppercase px-1.5 py-0.5 rounded ${
+                            className={`text-[9px] font-bold uppercase px-1.5 py-0.5 rounded shrink-0 ${
                               champ.unlockCategory === 'chase'
                                 ? 'bg-amber-500/20 text-amber-300 border border-amber-500/30'
                                 : champ.unlockCategory === 'capstone'
@@ -335,18 +486,43 @@ export function ReferencePage() {
                           </span>
                         )}
                       </div>
-                      {isDone ? (
-                        <CheckCircle2 className="w-5 h-5 text-emerald-400 shrink-0" />
-                      ) : (
-                        <Circle className="w-5 h-5 text-slate-600 shrink-0" />
+
+                      {champ.isUnlockable && (
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            toggleUnlocked(champ.id);
+                          }}
+                          title={
+                            isDone
+                              ? lang === 'vi'
+                                ? 'Bỏ đánh dấu đã mở khóa'
+                                : 'Unmark unlocked'
+                              : lang === 'vi'
+                                ? 'Đánh dấu đã mở khóa trong trận'
+                                : 'Mark as unlocked in match'
+                          }
+                          className="p-0.5 rounded-full hover:bg-slate-800 transition cursor-pointer shrink-0"
+                        >
+                          {isDone ? (
+                            <CheckCircle2 className="w-5 h-5 text-emerald-400" />
+                          ) : (
+                            <Circle className="w-5 h-5 text-slate-600 hover:text-fuchsia-400" />
+                          )}
+                        </button>
                       )}
                     </div>
 
+                    {/* Traits */}
                     <div className="flex flex-wrap gap-1 mt-1">
                       {champ.traits.map((tid) => {
                         const tr = TRAIT_MAP.get(tid);
                         return (
-                          <span key={tid} className="inline-flex items-center gap-1 text-[10px] px-1.5 py-0.5 rounded bg-slate-950 text-slate-300">
+                          <span
+                            key={tid}
+                            className="inline-flex items-center gap-1 text-[10px] px-1.5 py-0.5 rounded bg-slate-950 text-slate-300 border border-slate-800/80"
+                          >
                             <TraitIcon trait={tr} size="xs" />
                             <span>{tText(tr?.name, lang)}</span>
                           </span>
@@ -354,14 +530,35 @@ export function ReferencePage() {
                       })}
                     </div>
 
-                    <p className="mt-2 text-xs text-slate-300 leading-relaxed">
-                      🔓 {tText(champ.unlockCondition, lang)}
-                    </p>
+                    {/* Recommended 3 BiS items preview */}
+                    <div className="flex items-center gap-1.5 mt-2">
+                      <span className="text-[10px] font-bold text-slate-500 uppercase">BiS:</span>
+                      <div className="flex items-center gap-1">
+                        {recItems.map((it, idx) =>
+                          it ? (
+                            <ItemIcon key={idx} icon={it.icon} name={tText(it.name, lang)} size="xs" />
+                          ) : null
+                        )}
+                      </div>
+                    </div>
+
+                    {/* Unlock condition if unlockable */}
+                    {champ.isUnlockable && champ.unlockCondition && (
+                      <p className="mt-1.5 text-[11px] text-fuchsia-200/90 leading-snug bg-fuchsia-950/30 border border-fuchsia-500/20 rounded-lg px-2 py-1">
+                        🔓 {tText(champ.unlockCondition, lang)}
+                      </p>
+                    )}
                   </div>
                 </div>
               );
             })}
           </div>
+
+          {filteredChampions.length === 0 && (
+            <div className="rounded-2xl border border-slate-800 bg-slate-900/50 p-8 text-center text-xs text-slate-400">
+              {lang === 'vi' ? 'Không tìm thấy tướng nào phù hợp với bộ lọc.' : 'No champions match the current filters.'}
+            </div>
+          )}
         </div>
       )}
 
