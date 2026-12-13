@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { memo, useState } from 'react';
 import type { Trait } from '../types/tft';
 
 interface TraitIconProps {
@@ -14,7 +14,7 @@ const SIZE_MAP = {
   lg: 'w-6 h-6',
 };
 
-export function TraitIcon({ trait, size = 'sm', className = '' }: TraitIconProps) {
+export const TraitIcon = memo(function TraitIcon({ trait, size = 'sm', className = '' }: TraitIconProps) {
   const [failed, setFailed] = useState(false);
 
   if (!trait) return null;
@@ -27,6 +27,7 @@ export function TraitIcon({ trait, size = 'sm', className = '' }: TraitIconProps
         alt={trait.name.en}
         title={`${trait.name.vi} (${trait.name.en})`}
         loading="lazy"
+        decoding="async"
         onError={() => setFailed(true)}
         className={`inline-block object-contain shrink-0 brightness-110 ${SIZE_MAP[size]} ${className}`}
       />
@@ -41,4 +42,4 @@ export function TraitIcon({ trait, size = 'sm', className = '' }: TraitIconProps
       {trait.name.en.slice(0, 2).toUpperCase()}
     </span>
   );
-}
+});

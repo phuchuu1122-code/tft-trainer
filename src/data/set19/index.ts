@@ -1,7 +1,6 @@
 import { SET19_TRAITS } from './traits';
 import { SET19_CHAMPIONS } from './champions';
 import { COMPONENTS, COMPLETED_ITEMS, EMBLEMS } from './items';
-import { SET19_AUGMENTS } from './augments';
 import { SET19_META_COMPS } from './comps';
 import { ROLL_ODDS, BAG_SIZES } from './rollOdds';
 import type { Champion, CompletedItem, ComponentItem, EmblemItem, Trait } from '../../types/tft';
@@ -13,7 +12,6 @@ export const CHAMPIONS = SET19_CHAMPIONS;
 export const ITEM_COMPONENTS = COMPONENTS;
 export const ITEMS = COMPLETED_ITEMS;
 export const ITEM_EMBLEMS = EMBLEMS;
-export const AUGMENTS = SET19_AUGMENTS;
 export const META_COMPS = SET19_META_COMPS;
 export { ROLL_ODDS, BAG_SIZES };
 

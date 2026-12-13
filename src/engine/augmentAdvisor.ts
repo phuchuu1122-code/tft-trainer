@@ -1,12 +1,12 @@
 import type { Augment, BoardUnit, LocalizedText, MetaComp } from '../types/tft';
 import {
-  AUGMENTS,
   CHAMPIONS,
   CHAMPION_MAP,
   EMBLEM_BY_ID_MAP,
   META_COMPS,
   TRAIT_MAP,
 } from '../data/set19';
+import { SET19_AUGMENTS as AUGMENTS } from '../data/set19/augments';
 import { getRecommendedItemsForChampion } from '../data/set19/recommendedItems';
 import { calculateSynergies } from './synergyCalc';
 

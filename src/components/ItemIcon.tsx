@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { memo, useState } from 'react';
 
 interface ItemIconProps {
   icon?: string;
@@ -15,7 +15,7 @@ const SIZE_MAP = {
   lg: 'w-9 h-9',
 };
 
-export function ItemIcon({
+export const ItemIcon = memo(function ItemIcon({
   icon,
   name = '',
   size = 'sm',
@@ -31,6 +31,7 @@ export function ItemIcon({
         alt={name}
         title={name}
         loading="lazy"
+        decoding="async"
         onError={() => setFailed(true)}
         className={`inline-block rounded object-cover shrink-0 border ${
           isEmblem ? 'border-fuchsia-400/70' : 'border-amber-400/40'
@@ -47,4 +48,4 @@ export function ItemIcon({
       {icon && !icon.startsWith('http') ? icon : name.slice(0, 2).toUpperCase()}
     </span>
   );
-}
+});

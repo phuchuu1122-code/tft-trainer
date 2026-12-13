@@ -11,12 +11,12 @@ const ALLOWED_RIOT_HOSTS = new Set([
   'europe.api.riotgames.com',
 ]);
 
-function jsonResponse(data, status = 200) {
+function jsonResponse(data, status = 200, cacheControl = 'no-store') {
   return new Response(JSON.stringify(data), {
     status,
     headers: {
       'Content-Type': 'application/json',
-      'Cache-Control': 'no-store',
+      'Cache-Control': cacheControl,
     },
   });
 }
@@ -83,17 +83,21 @@ export default {
             return jsonResponse({ found: false, payload: null });
           }
 
-          return jsonResponse({
-            found: true,
-            payload: {
-              server: row.server,
-              patch: row.patch,
-              matchesAnalyzed: row.matches_analyzed,
-              playersScanned: row.players_scanned,
-              comps: JSON.parse(row.comps_json),
-              updatedAt: row.updated_at,
+          return jsonResponse(
+            {
+              found: true,
+              payload: {
+                server: row.server,
+                patch: row.patch,
+                matchesAnalyzed: row.matches_analyzed,
+                playersScanned: row.players_scanned,
+                comps: JSON.parse(row.comps_json),
+                updatedAt: row.updated_at,
+              },
             },
-          });
+            200,
+            'public, max-age=60, s-maxage=120'
+          );
         } catch (err) {
           return jsonResponse({ error: String(err) }, 500);
         }

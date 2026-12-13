@@ -79,6 +79,22 @@ function riotTftApiProxy(): Plugin {
 }
 
 export default defineConfig({
+  build: {
+    target: 'es2020',
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules')) {
+            if (id.includes('lucide-react')) return 'vendor-icons';
+            if (id.includes('react') || id.includes('zustand')) return 'vendor-react';
+            return 'vendor-misc';
+          }
+          if (id.includes('augments.generated.json')) return 'data-augments';
+          if (id.includes('specialItems.generated.json')) return 'data-special-items';
+        },
+      },
+    },
+  },
   plugins: [
     react(),
     tailwindcss(),

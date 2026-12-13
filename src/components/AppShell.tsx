@@ -40,7 +40,10 @@ const NAV_ITEMS: { id: AppTab; icon: typeof Home; highlight?: boolean }[] = [
 ];
 
 export function AppShell({ children }: { children: ReactNode }) {
-  const { lang, setLang, activeTab, setActiveTab } = useAppStore();
+  const lang = useAppStore((s) => s.lang);
+  const setLang = useAppStore((s) => s.setLang);
+  const activeTab = useAppStore((s) => s.activeTab);
+  const setActiveTab = useAppStore((s) => s.setActiveTab);
   const [installPrompt, setInstallPrompt] = useState<BeforeInstallPromptEvent | null>(null);
   const [isInstalled, setIsInstalled] = useState<boolean>(() => {
     if (typeof window === 'undefined') return false;

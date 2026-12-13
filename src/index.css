@@ -10,6 +10,13 @@
     color: #f1f5f9;
     font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
     overflow-x: hidden;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  button,
+  a,
+  select {
+    touch-action: manipulation;
   }
 }
 
@@ -37,4 +44,10 @@
 /* Prismatic gradient border helper */
 .prismatic-gradient {
   background: linear-gradient(135deg, #38bdf8 0%, #e879f9 50%, #fbbf24 100%);
+}
+
+/* Skip offscreen layout & paint work on long card lists */
+.cv-card {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 210px;
 }

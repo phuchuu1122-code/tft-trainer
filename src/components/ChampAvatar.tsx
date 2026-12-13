@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { memo, useState } from 'react';
 import type { Champion, Lang } from '../types/tft';
 import { getCostBgClass, getCostBorderClass } from '../engine/synergyCalc';
 import { useAppStore } from '../store/useAppStore';
@@ -19,7 +19,7 @@ const SIZE_CLASSES = {
   lg: 'w-14 h-14 text-base',
 };
 
-export function ChampAvatar({
+export const ChampAvatar = memo(function ChampAvatar({
   champion,
   size = 'md',
   showCost = false,
@@ -52,6 +52,7 @@ export function ChampAvatar({
             src={champion.icon}
             alt={champion.name.en}
             loading="lazy"
+            decoding="async"
             onError={() => setImgFailed(true)}
             className="w-full h-full object-cover"
           />
@@ -98,4 +99,4 @@ export function ChampAvatar({
       )}
     </div>
   );
-}
+});
