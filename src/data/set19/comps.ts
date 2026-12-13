@@ -65,7 +65,7 @@ export const SET19_META_COMPS: MetaComp[] = [
       { championId: 'bard', row: 3, col: 1, stars: 2, items: [] },
       { championId: 'mel', row: 3, col: 3, stars: 2, items: ['morello'] },
       { championId: 'locke', row: 3, col: 5, stars: 2, items: ['infinity_edge', 'last_whisper'] },
-      { championId: 'kayle', row: 3, col: 6, stars: 2, items: ['guinsoo', 'nashors', 'rabadon'] },
+      { championId: 'kayle', row: 3, col: 6, stars: 2, items: ['guinsoo', 'jeweled_gauntlet', 'rabadon'] },
     ],
   },
 
@@ -132,7 +132,7 @@ export const SET19_META_COMPS: MetaComp[] = [
       { championId: 'evelynn', row: 1, col: 1, stars: 2, items: [] },
       { championId: 'akali_kda', row: 2, col: 6, stars: 2, items: ['bloodthirster', 'edge_of_night', 'infinity_edge'] },
       { championId: 'kaisa', row: 3, col: 1, stars: 2, items: [] },
-      { championId: 'ahri', row: 3, col: 5, stars: 2, items: ['shojin', 'jeweled_gauntlet', 'nashors'] },
+      { championId: 'ahri', row: 3, col: 5, stars: 2, items: ['shojin', 'jeweled_gauntlet', 'rabadon'] },
     ],
   },
 
@@ -165,7 +165,7 @@ export const SET19_META_COMPS: MetaComp[] = [
       { championId: 'gwen', row: 1, col: 1, stars: 2, items: ['hoj', 'jeweled_gauntlet', 'edge_of_night'] },
       { championId: 'annie', row: 3, col: 1, stars: 2, items: ['shojin', 'nashors'] },
       { championId: 'lux', row: 3, col: 3, stars: 2, items: [] },
-      { championId: 'aurora', row: 3, col: 6, stars: 2, items: ['shojin', 'rabadon', 'morello'] },
+      { championId: 'aurora', row: 3, col: 6, stars: 2, items: ['shojin', 'morello', 'statikk'] },
     ],
   },
 
@@ -198,7 +198,7 @@ export const SET19_META_COMPS: MetaComp[] = [
       { championId: 'gragas', row: 0, col: 5, stars: 2, items: [] },
       { championId: 'yuumi', row: 3, col: 2, stars: 2, items: ['blue_buff', 'morello'] },
       { championId: 'kaisa', row: 3, col: 1, stars: 2, items: [] },
-      { championId: 'draven', row: 3, col: 6, stars: 3, items: ['guinsoo', 'infinity_edge', 'bloodthirster'] },
+      { championId: 'draven', row: 3, col: 6, stars: 3, items: ['infinity_edge', 'shojin', 'last_whisper'] },
       { championId: 'twisted_fate', row: 3, col: 4, stars: 2, items: ['statikk'] },
     ],
   },
@@ -232,7 +232,7 @@ export const SET19_META_COMPS: MetaComp[] = [
       { championId: 'yone', row: 1, col: 5, stars: 2, items: ['bloodthirster', 'titans', 'quicksilver'] },
       { championId: 'ezreal', row: 3, col: 1, stars: 2, items: [] },
       { championId: 'alune', row: 3, col: 3, stars: 2, items: ['shojin', 'morello'] },
-      { championId: 'aphelios', row: 3, col: 6, stars: 2, items: ['deathblade', 'guinsoo', 'infinity_edge'] },
+      { championId: 'aphelios', row: 3, col: 6, stars: 2, items: ['guinsoo', 'runaan', 'giant_slayer'] },
     ],
   },
 
@@ -393,7 +393,7 @@ export const SET19_META_COMPS: MetaComp[] = [
     units: [
       { championId: 'ekko', row: 0, col: 3, stars: 2, items: ['crownguard', 'ionic_spark_item', 'warmogs'] },
       { championId: 'kennen', row: 0, col: 2, stars: 2, items: [] },
-      { championId: 'yasuo', row: 0, col: 4, stars: 2, items: ['bloodthirster', 'titans', 'edge_of_night'] },
+      { championId: 'yasuo', row: 0, col: 4, stars: 2, items: ['bloodthirster', 'steraks', 'edge_of_night'] },
       { championId: 'qiyana', row: 1, col: 1, stars: 2, items: [] },
       { championId: 'akali_td', row: 1, col: 6, stars: 2, items: ['bloodthirster', 'edge_of_night', 'hoj'] },
       { championId: 'pyke', row: 1, col: 5, stars: 2, items: [] },
@@ -429,7 +429,7 @@ export const SET19_META_COMPS: MetaComp[] = [
       { championId: 'camille', row: 0, col: 4, stars: 2, items: [] },
       { championId: 'pyke', row: 1, col: 5, stars: 2, items: ['edge_of_night', 'hoj'] },
       { championId: 'varus', row: 3, col: 1, stars: 2, items: [] },
-      { championId: 'vayne', row: 3, col: 4, stars: 2, items: ['guinsoo', 'runaan', 'deathblade'] },
+      { championId: 'vayne', row: 3, col: 4, stars: 2, items: ['guinsoo', 'runaan', 'giant_slayer'] },
       { championId: 'locke', row: 3, col: 6, stars: 2, items: ['guinsoo', 'infinity_edge', 'giant_slayer'] },
       { championId: 'twisted_fate', row: 3, col: 0, stars: 2, items: [] },
     ],
@@ -590,7 +590,7 @@ export const SET19_META_COMPS: MetaComp[] = [
       vi: 'Lắp sớm Bùa Xanh + Quỷ Thư + Quyền Trượng cho Malzahar để đạt mốc 60.000 sát thương vào Stage 5.',
     },
     units: [
-      { championId: 'baron_nashor', row: 0, col: 3, stars: 2, items: ['bloodthirster', 'rabadon', 'jeweled_gauntlet'] },
+      { championId: 'baron_nashor', row: 0, col: 3, stars: 2, items: ['bloodthirster', 'steraks', 'infinity_edge'] },
       { championId: 'braum', row: 0, col: 2, stars: 2, items: ['warmogs', 'gargoyle'] },
       { championId: 'ksante', row: 0, col: 4, stars: 2, items: [] },
       { championId: 'leona', row: 0, col: 5, stars: 2, items: [] },
