@@ -15,6 +15,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "D",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -23,8 +24,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "D"
+    }
   },
   {
     "id": "DA_Kennen19_HeroAugment",
@@ -45,6 +45,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "kennen"
@@ -55,8 +56,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_PartialAscension",
@@ -72,6 +72,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_PartialAscension.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -80,8 +81,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_BandOfThieves",
@@ -99,6 +99,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -107,8 +108,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_StatsOnStats",
@@ -124,6 +124,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_StatsOnStats.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -132,8 +133,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_FeelingLucky",
@@ -151,6 +151,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -159,8 +160,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_HealingOrbsI",
@@ -178,6 +178,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -186,8 +187,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_ForgeAFriend",
@@ -206,6 +206,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -214,8 +215,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_VerticalityI",
@@ -233,6 +233,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -241,8 +242,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_ReunionShowI",
@@ -260,6 +260,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -268,8 +269,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_SliceOfLife",
@@ -288,6 +288,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -296,8 +297,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Sett19_HeroAugment",
@@ -315,6 +315,7 @@
     "tags": [
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "sett"
@@ -325,8 +326,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_TheDrop",
@@ -347,6 +347,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -355,8 +356,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_BackupBows",
@@ -374,6 +374,7 @@
     "tags": [
       "emblem"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -382,8 +383,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_Expedition",
@@ -401,6 +401,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -409,8 +410,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_SilverSpoon",
@@ -429,6 +429,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -437,8 +438,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_FighterApprentice",
@@ -456,6 +456,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -464,8 +465,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_FutureFocused",
@@ -484,6 +484,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -492,8 +493,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_TankApprentice",
@@ -509,6 +509,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_TankApprentice.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -517,8 +518,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_Kingslayer",
@@ -536,6 +536,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -544,8 +545,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_CalledShot",
@@ -563,6 +563,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -571,8 +572,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_CaretakersAlly",
@@ -591,6 +591,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -599,8 +600,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_GoodForSomethingI",
@@ -619,6 +619,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -627,8 +628,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_MakeshiftArmorI",
@@ -646,6 +646,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -654,8 +655,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_Steamroll",
@@ -671,6 +671,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_Steamroll.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -679,8 +680,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_PandorasBench",
@@ -699,6 +699,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -707,8 +708,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Dummify",
@@ -727,6 +727,7 @@
       "emblem",
       "econ"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -735,8 +736,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_VIPAccess",
@@ -754,6 +754,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -762,8 +763,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_VIPAccessPlus",
@@ -781,6 +781,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -789,8 +790,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_VIPAccessPlusPlus",
@@ -808,6 +808,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -816,8 +817,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_LateGameSpecialist",
@@ -836,6 +836,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "D",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -844,8 +845,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "D"
+    }
   },
   {
     "id": "DA_MissedConnections",
@@ -864,6 +864,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -872,8 +873,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_CraftedCrafting",
@@ -891,6 +891,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -899,8 +900,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_IronAssets",
@@ -919,6 +919,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -927,8 +928,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_ExtraBuckles",
@@ -944,6 +944,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_ExtraBuckles.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -952,8 +953,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_KickStart",
@@ -972,6 +972,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -980,8 +981,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_PatienceIsAVirtue",
@@ -999,6 +999,7 @@
     "tags": [
       "reroll"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1007,8 +1008,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_GlassCannon_Silver",
@@ -1024,6 +1024,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_GlassCannon_Silver.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1032,8 +1033,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_FlowingTears",
@@ -1051,6 +1051,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -1059,8 +1060,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_LatentForge",
@@ -1078,6 +1078,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1086,8 +1087,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_CheatCode",
@@ -1103,6 +1103,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_CheatCode.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1111,8 +1112,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_CarveAPath",
@@ -1130,6 +1130,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -1138,8 +1139,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_OneTwosThree",
@@ -1158,6 +1158,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1166,8 +1167,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_OneTwoFive",
@@ -1187,6 +1187,7 @@
       "reroll",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1195,8 +1196,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_AugmentedPower",
@@ -1212,6 +1212,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_AugmentedPower.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1220,8 +1221,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_CritQuintessence",
@@ -1240,6 +1240,7 @@
       "econ",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -1248,8 +1249,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_Lillia19_HeroAugment",
@@ -1268,6 +1268,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "lillia"
@@ -1278,8 +1279,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_ThreeFourTime",
@@ -1297,6 +1297,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1305,8 +1306,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_FourFourTime",
@@ -1325,6 +1325,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1333,8 +1334,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_GroupHugI",
@@ -1352,6 +1352,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -1360,8 +1361,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_BranchingOut",
@@ -1379,6 +1379,7 @@
     "tags": [
       "emblem"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1387,8 +1388,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_BranchingOutPlus",
@@ -1407,6 +1407,7 @@
       "emblem",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1415,8 +1416,7 @@
       "grantsEmblem": true,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_ChampDelivery",
@@ -1435,6 +1435,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1443,8 +1444,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ChampDeliveryPlus",
@@ -1462,6 +1462,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1470,8 +1471,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ChampDeliveryPlusPlus",
@@ -1490,6 +1490,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1498,8 +1499,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_FighterFlight",
@@ -1517,6 +1517,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -1525,8 +1526,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_SlightlyMagicRoll",
@@ -1542,6 +1542,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_SlightlyMagicRoll.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1550,8 +1551,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Olaf19_HeroAugment",
@@ -1570,6 +1570,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "olaf"
@@ -1580,8 +1581,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_DangerousDuet",
@@ -1599,6 +1599,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -1607,8 +1608,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_TwinGuardians",
@@ -1626,6 +1626,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -1634,8 +1635,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_KnowledgeDownload",
@@ -1654,6 +1654,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1662,8 +1663,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_CapitalGainsI",
@@ -1682,6 +1682,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1690,8 +1691,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_BoxingLessons",
@@ -1709,6 +1709,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -1717,8 +1718,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_FocusedFire",
@@ -1736,6 +1736,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -1744,8 +1745,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_CelestialBlessingI",
@@ -1763,6 +1763,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -1771,8 +1772,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_BeltSmith1",
@@ -1790,6 +1790,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1798,8 +1799,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_StaffSmith1",
@@ -1817,6 +1817,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1825,8 +1826,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_SwordSmith1",
@@ -1844,6 +1844,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1852,8 +1853,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_CasterApprentice",
@@ -1869,6 +1869,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_CasterApprentice.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1877,8 +1878,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_QuickStreaks",
@@ -1896,6 +1896,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1904,8 +1905,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_FindYourCenter",
@@ -1923,6 +1923,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -1931,8 +1932,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_ItemGrabBag",
@@ -1950,6 +1950,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -1958,8 +1959,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_TheTower",
@@ -1981,6 +1981,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -1989,8 +1990,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_PandorasItemsI",
@@ -2008,6 +2008,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2016,8 +2017,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_YoungAndWildAndFree",
@@ -2036,6 +2036,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2044,8 +2045,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ElectrochargeI",
@@ -2063,6 +2063,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -2071,8 +2072,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_SmallGrabBag",
@@ -2090,6 +2090,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2098,8 +2099,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_SilverDestiny",
@@ -2118,6 +2118,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2126,8 +2127,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_SilverDestinyPlus",
@@ -2146,6 +2146,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2154,8 +2155,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_SilverDestinyPlusPlus",
@@ -2174,6 +2174,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2182,8 +2183,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Elise19_HeroAugment",
@@ -2202,6 +2202,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "elise"
@@ -2212,8 +2213,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_WorldTour",
@@ -2231,6 +2231,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2239,8 +2240,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_MarksmanApprentice",
@@ -2256,6 +2256,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_MarksmanApprentice.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2264,8 +2265,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_TeamBuilding",
@@ -2285,6 +2285,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -2293,8 +2294,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Recombobulator",
@@ -2310,6 +2310,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_Recombobulator.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "D",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2318,8 +2319,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "D"
+    }
   },
   {
     "id": "DA_RollingForDays",
@@ -2335,6 +2335,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_RollingForDays.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2343,8 +2344,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Pilfer",
@@ -2363,6 +2363,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2371,8 +2372,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_ArcaneViktory",
@@ -2388,6 +2388,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_ArcaneViktory.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2396,8 +2397,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_EarlyLearnings",
@@ -2417,6 +2417,7 @@
       "reroll",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -2425,8 +2426,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_BattleOfTheBands",
@@ -2444,6 +2444,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -2452,8 +2453,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_InfinityProtection",
@@ -2474,6 +2474,7 @@
       "fast8",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -2482,8 +2483,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Augment19_Heartsteel_SmallSquad",
@@ -2503,6 +2503,7 @@
     "tags": [
       "trait"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [
         "sett",
@@ -2514,8 +2515,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_BundleOShrooms",
@@ -2534,6 +2534,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2542,8 +2543,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_RareCollection",
@@ -2561,6 +2561,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -2569,8 +2570,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_StatsOnStatsII",
@@ -2586,6 +2586,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_StatsOnStatsII.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2594,8 +2595,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_ClutteredMind",
@@ -2614,6 +2614,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2622,8 +2623,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_SpreadingRoots",
@@ -2639,6 +2639,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_SpreadingRoots.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2647,8 +2648,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_SpreadingRootsPlus",
@@ -2667,6 +2667,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2675,8 +2676,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_DoubleTrouble",
@@ -2695,6 +2695,7 @@
       "reroll",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -2703,8 +2704,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_HealingOrbsII",
@@ -2722,6 +2722,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -2730,8 +2731,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_CyberneticImplants_Gold",
@@ -2750,6 +2750,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -2758,8 +2759,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_VerticalityII",
@@ -2777,6 +2777,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -2785,8 +2786,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_InvestmentStrategyI",
@@ -2806,6 +2806,7 @@
       "fast8",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -2814,8 +2815,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_WorththeWait",
@@ -2834,6 +2834,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2842,8 +2843,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_CaretakersFavor",
@@ -2861,6 +2861,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2869,8 +2870,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_ReunionShowII",
@@ -2888,6 +2888,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2896,8 +2897,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ChaliceOfPowerAugment",
@@ -2916,6 +2916,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -2924,8 +2925,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_MoneyHungry_NotBroken",
@@ -2944,6 +2944,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2952,8 +2953,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_MoneyHungryPlus",
@@ -2972,6 +2972,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -2980,8 +2981,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_TonsOfStatsI",
@@ -2999,6 +2999,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -3007,8 +3008,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_TheDropGold",
@@ -3029,6 +3029,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -3037,8 +3038,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_FrontlineFoundation",
@@ -3059,6 +3059,7 @@
       "reroll",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -3067,8 +3068,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Pentakill19_GatheringStorm",
@@ -3088,6 +3088,7 @@
     "tags": [
       "trait"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [
         "gnar",
@@ -3100,8 +3101,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_Renekton19_HeroAugment",
@@ -3119,6 +3119,7 @@
     "tags": [
       "trait"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "renekton"
@@ -3129,8 +3130,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Choreographer19_DanceParty",
@@ -3151,6 +3151,7 @@
       "trait",
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3159,8 +3160,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_Renegade19_HighRolling",
@@ -3181,6 +3181,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [
         "qiyana"
@@ -3191,8 +3192,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_MaxBuild",
@@ -3210,6 +3210,7 @@
     "tags": [
       "reroll"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3218,8 +3219,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_Warpath",
@@ -3238,6 +3238,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3246,8 +3247,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_18_FOURcing",
@@ -3267,6 +3267,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3275,8 +3276,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_ThatsThatEspresso",
@@ -3294,6 +3294,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -3302,8 +3303,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_ArmorStand",
@@ -3323,6 +3323,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -3331,8 +3332,7 @@
       "grantsEmblem": true,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_MakeshiftArmorII",
@@ -3350,6 +3350,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -3358,8 +3359,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_CryMeARiver",
@@ -3377,6 +3377,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -3385,8 +3386,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_BoosterPack",
@@ -3404,6 +3404,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3412,8 +3413,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_BoosterPackPlus",
@@ -3432,6 +3432,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3440,8 +3441,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_BoosterPackPlusPlus",
@@ -3460,6 +3460,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3468,8 +3469,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Slammin",
@@ -3488,6 +3488,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3496,8 +3497,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_SlamminPlus",
@@ -3516,6 +3516,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3524,8 +3525,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_DuoQueue",
@@ -3545,6 +3545,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3553,8 +3554,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_PlotArmor",
@@ -3572,6 +3572,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -3580,8 +3581,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_Omelas",
@@ -3600,6 +3600,7 @@
       "emblem",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -3608,8 +3609,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_VIPAccessIIPlus",
@@ -3627,6 +3627,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3635,8 +3636,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_BodyguardTraining",
@@ -3658,6 +3658,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -3666,8 +3667,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_AimHigh",
@@ -3687,6 +3687,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3695,8 +3696,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_JeweledLotus_I",
@@ -3714,6 +3714,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -3722,8 +3723,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_RanduinsOmenAugment",
@@ -3742,6 +3742,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -3750,8 +3751,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_SoloPlate",
@@ -3769,6 +3769,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -3777,8 +3778,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_TradeSector",
@@ -3797,6 +3797,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3805,8 +3806,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_TradeSectorPlus",
@@ -3825,6 +3825,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3833,8 +3834,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_PatientStudy",
@@ -3852,6 +3852,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3860,8 +3861,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_TheGoldenDragon",
@@ -3880,6 +3880,7 @@
       "econ",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -3888,8 +3889,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_AllThatShimmers",
@@ -3908,6 +3908,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3916,8 +3917,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_AllThatShimmers+",
@@ -3937,6 +3937,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3945,8 +3946,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Epoch",
@@ -3965,6 +3965,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -3973,8 +3974,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_EpochPlus",
@@ -3993,6 +3993,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4001,8 +4002,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ItsMeBaby",
@@ -4022,6 +4022,7 @@
       "econ",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -4030,8 +4031,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_GlassCannon_Gold",
@@ -4047,6 +4047,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_GlassCannon_Gold.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4055,8 +4056,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_SpiritOfRedemption",
@@ -4074,6 +4074,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -4082,8 +4083,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_PortableForge",
@@ -4101,6 +4101,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4109,8 +4110,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_ExclusiveCustomization",
@@ -4130,6 +4130,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4138,8 +4139,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Classical19_CombatAugment",
@@ -4157,6 +4157,7 @@
     "tags": [
       "trait"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [
         "katarina",
@@ -4168,8 +4169,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_CheatCodeGold",
@@ -4185,6 +4185,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_CheatCodeGold.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4193,8 +4194,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_WovenMagic",
@@ -4213,6 +4213,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -4221,8 +4222,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_IonicSpark19_ForeverBurningBrighter",
@@ -4243,6 +4243,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "elise",
@@ -4255,8 +4256,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Augment19_Heartsteel_BigSolo",
@@ -4276,6 +4276,7 @@
     "tags": [
       "trait"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [
         "kayn",
@@ -4288,8 +4289,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_GoodFOURtune",
@@ -4308,6 +4308,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4316,8 +4317,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Swiftstriker19_DeathByAThousandCuts",
@@ -4339,6 +4339,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "yunara",
@@ -4350,8 +4351,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_ConstructACompanion",
@@ -4370,6 +4370,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4378,8 +4379,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_SalvageBin",
@@ -4397,6 +4397,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4405,8 +4406,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_SalvageBinPlus",
@@ -4424,6 +4424,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4432,8 +4433,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_NoScoutNoPivot",
@@ -4451,6 +4451,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -4459,8 +4460,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_Replication",
@@ -4478,6 +4478,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4486,8 +4487,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_CookingPot",
@@ -4507,6 +4507,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4515,8 +4516,7 @@
       "grantsEmblem": true,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_GroupHugII",
@@ -4534,6 +4534,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -4542,8 +4543,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_FighterFlightII",
@@ -4561,6 +4561,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -4569,8 +4570,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_CelestialBlessingII",
@@ -4588,6 +4588,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -4596,8 +4597,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Pinata",
@@ -4617,6 +4617,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4625,8 +4626,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_CognitiveOverload",
@@ -4645,6 +4645,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4653,8 +4654,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_BonusGift",
@@ -4670,6 +4670,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_BonusGift.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4678,8 +4679,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_BonusGiftPlus",
@@ -4695,6 +4695,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_BonusGiftPlus.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4703,8 +4704,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_LegionOfThrees",
@@ -4725,6 +4725,7 @@
       "reroll",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -4733,8 +4734,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Augment19_Manager_StakeholderMeeting",
@@ -4756,6 +4756,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [
         "leona"
@@ -4766,8 +4767,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_Augment19_Manager_StakeholderMeetingLate",
@@ -4789,6 +4789,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [
         "leona"
@@ -4799,8 +4800,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_SubmitToThePit",
@@ -4818,6 +4818,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -4826,8 +4827,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_Glitterbomb19_RerollExe",
@@ -4849,6 +4849,7 @@
       "trait",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "ziggs"
@@ -4859,8 +4860,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_DemonVision19_RockAllNite",
@@ -4881,6 +4881,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [
         "olaf",
@@ -4893,8 +4894,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_BirthdayReunion",
@@ -4915,6 +4915,7 @@
       "reroll",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4923,8 +4924,7 @@
       "grantsEmblem": true,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_BacklineBlueprint",
@@ -4943,6 +4943,7 @@
       "emblem",
       "econ"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -4951,8 +4952,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_DangerousDuetII",
@@ -4970,6 +4970,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -4978,8 +4979,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_SpeedyDoubleKill",
@@ -4998,6 +4998,7 @@
       "econ",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -5006,8 +5007,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_Hustler",
@@ -5026,6 +5026,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5034,8 +5035,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_KDA19_StarPower",
@@ -5055,6 +5055,7 @@
     "tags": [
       "trait"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "lillia",
@@ -5066,8 +5067,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_KDA19_RunningWild",
@@ -5088,6 +5088,7 @@
       "trait",
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [
         "lillia",
@@ -5099,8 +5100,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_GainGold",
@@ -5119,6 +5119,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5127,8 +5128,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Jazz19_DigOnThis",
@@ -5148,6 +5148,7 @@
     "tags": [
       "trait"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [
         "lucian",
@@ -5159,8 +5160,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_CapitalGainsII",
@@ -5179,6 +5179,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5187,8 +5188,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Ascension",
@@ -5204,6 +5204,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_Ascension.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5212,8 +5213,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_LateGameScaling",
@@ -5234,6 +5234,7 @@
       "fast8",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -5242,8 +5243,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_IonicSpark19_LightUpTheSky",
@@ -5264,6 +5264,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [
         "elise",
@@ -5276,8 +5277,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_PromisedProtection",
@@ -5295,6 +5295,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -5303,8 +5304,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_GildedSteel",
@@ -5325,6 +5325,7 @@
       "fast8",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -5333,8 +5334,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_BeltSmith2",
@@ -5352,6 +5352,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5360,8 +5361,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_Staffsmith",
@@ -5379,6 +5379,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5387,8 +5388,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_Swordsmith",
@@ -5406,6 +5406,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5414,8 +5415,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ZZRotAugment",
@@ -5433,6 +5433,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5441,8 +5442,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ClearMind",
@@ -5461,6 +5461,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5469,8 +5470,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_CalculatedLoss",
@@ -5488,6 +5488,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5496,8 +5497,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_HardBargain",
@@ -5516,6 +5516,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5524,8 +5525,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Annie19_HeroAugment",
@@ -5544,6 +5544,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "annie",
@@ -5555,8 +5556,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_ChampionAirdrop",
@@ -5575,6 +5575,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5583,8 +5584,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_SoloLeveling",
@@ -5604,6 +5604,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5612,8 +5613,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_IonicSpark19_OurHeartsAligned",
@@ -5634,6 +5634,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [
         "elise",
@@ -5646,8 +5647,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_HeartOfSteel",
@@ -5665,6 +5665,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -5673,8 +5674,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_PandorasItemsIIMinus",
@@ -5693,6 +5693,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5701,8 +5702,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_PandorasItemsIIPlus",
@@ -5721,6 +5721,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5729,8 +5730,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_PandorasItemsIIPlusPlus",
@@ -5749,6 +5749,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5757,8 +5758,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_CyberneticUplink_Gold",
@@ -5777,6 +5777,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -5785,8 +5786,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_SeraphimsStaff",
@@ -5804,6 +5804,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -5812,8 +5813,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_ZekesHeraldAugment",
@@ -5832,6 +5832,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -5840,8 +5841,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ElectrochargeII",
@@ -5859,6 +5859,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -5867,8 +5868,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_DemonVision19_Deathbringer",
@@ -5889,6 +5889,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "olaf",
@@ -5901,8 +5902,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_BigGrabBag",
@@ -5922,6 +5922,7 @@
       "reroll",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5930,8 +5931,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_HeroicGrabBag",
@@ -5949,6 +5949,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5957,8 +5958,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_HeroicGrabBagPlus",
@@ -5976,6 +5976,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -5984,8 +5985,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_HeroicGrabBagPlusPlus",
@@ -6003,6 +6003,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6011,8 +6012,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_VIPAccessII",
@@ -6030,6 +6030,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6038,8 +6039,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_URF",
@@ -6059,6 +6059,7 @@
       "econ",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -6067,8 +6068,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_GoldDestiny",
@@ -6086,6 +6086,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6094,8 +6095,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_GoldDestinyPlus",
@@ -6114,6 +6114,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6122,8 +6123,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_AdvancedLoan",
@@ -6141,6 +6141,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6149,8 +6150,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_AdvancedLoanPlus",
@@ -6168,6 +6168,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6176,8 +6177,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ArmedAndGenerous",
@@ -6195,6 +6195,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -6203,8 +6204,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_TimeSkip",
@@ -6223,6 +6223,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6231,8 +6232,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_EpicRolldown",
@@ -6250,6 +6250,7 @@
     "tags": [
       "fast8"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6258,8 +6259,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_MagicRoll",
@@ -6275,6 +6275,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_MagicRoll.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6283,8 +6284,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_18_WeightTheWorth",
@@ -6302,6 +6302,7 @@
     "tags": [
       "reroll"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6310,8 +6311,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_BandOfThievesII",
@@ -6329,6 +6329,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6337,8 +6338,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_BandOfThievesIIPlus",
@@ -6356,6 +6356,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6364,8 +6365,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_BandOfThievesIIPlusPlus",
@@ -6383,6 +6383,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6391,8 +6392,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_MoneyMonsoon",
@@ -6411,6 +6411,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6419,8 +6420,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_TheTraitTree",
@@ -6439,6 +6439,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6447,8 +6448,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_TheTraitTreePlus",
@@ -6468,6 +6468,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6476,8 +6477,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_LivingForge",
@@ -6495,6 +6495,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6503,8 +6504,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_VerticalityIII",
@@ -6522,6 +6522,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -6530,8 +6531,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_InvestmentStrategy",
@@ -6551,6 +6551,7 @@
       "fast8",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -6559,8 +6560,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_WorththeWaitII",
@@ -6579,6 +6579,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6587,8 +6588,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ComebackStory",
@@ -6606,6 +6606,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -6614,8 +6615,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_TonsOfStatsII",
@@ -6633,6 +6633,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -6641,8 +6642,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_BeltOverflow",
@@ -6658,6 +6658,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_BeltOverflow.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6666,8 +6667,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_WandOverflow",
@@ -6685,6 +6685,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -6693,8 +6694,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_SwordOverflow",
@@ -6712,6 +6712,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -6720,8 +6721,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_TrueDamage19_PainIntoPassion",
@@ -6743,6 +6743,7 @@
       "econ",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "kennen",
@@ -6755,8 +6756,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_InvestedPlus",
@@ -6775,6 +6775,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6783,8 +6784,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_InvestedPlusPlus",
@@ -6803,6 +6803,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6811,8 +6812,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_UpwardMobility",
@@ -6831,6 +6831,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6839,8 +6840,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ThreeStepsAhead",
@@ -6859,6 +6859,7 @@
       "emblem",
       "econ"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6867,8 +6868,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_LuckyGloves",
@@ -6888,6 +6888,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6896,8 +6897,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_LuckyGlovesPlus",
@@ -6915,6 +6915,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6923,8 +6924,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_HoldTheLine",
@@ -6942,6 +6942,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -6950,8 +6951,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_LuxurySubscription",
@@ -6970,6 +6970,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -6978,8 +6979,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_NestingAnvils",
@@ -6998,6 +6998,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7006,8 +7007,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_NestingAnvilsPlus",
@@ -7026,6 +7026,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7034,8 +7035,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_BaronsLair",
@@ -7054,6 +7054,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -7062,8 +7063,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Heavenscale19_TheImmortalJourney",
@@ -7083,6 +7083,7 @@
       "econ",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "xayah"
@@ -7093,8 +7094,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_HeartsteelPrismaticTour",
@@ -7118,6 +7118,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -7126,8 +7127,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_HeartsteelPrismaticTourPlus",
@@ -7150,6 +7150,7 @@
       "reroll",
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -7158,8 +7159,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_PandorasBox",
@@ -7178,6 +7178,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7186,8 +7187,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_BoosterBox",
@@ -7203,6 +7203,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_BoosterBox.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7211,8 +7212,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_19_IonicSparkPrismaticTourPlus",
@@ -7233,6 +7233,7 @@
       "trait",
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7241,8 +7242,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_19_KDAPrismaticTourPlus",
@@ -7262,6 +7262,7 @@
     "tags": [
       "trait"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7270,8 +7271,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_WeStickTogether",
@@ -7291,6 +7291,7 @@
       "item",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -7299,8 +7300,7 @@
       "grantsEmblem": true,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_JeweledLotus_II",
@@ -7318,6 +7318,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -7326,8 +7327,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_BuriedTreasuresIII",
@@ -7345,6 +7345,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7353,8 +7354,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Oceansong19_EconAugment",
@@ -7374,6 +7374,7 @@
     "tags": [
       "trait"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [
         "taric",
@@ -7386,8 +7387,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_RadiantRelic",
@@ -7405,6 +7405,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7413,8 +7414,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_MadScience",
@@ -7432,6 +7432,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -7440,8 +7441,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_DeadlierBlades",
@@ -7459,6 +7459,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ad",
@@ -7467,8 +7468,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ExpectedUnexpectedness",
@@ -7484,6 +7484,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_ExpectedUnexpectedness.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7492,8 +7493,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_Flexible",
@@ -7511,6 +7511,7 @@
     "tags": [
       "emblem"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7519,8 +7520,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_TacticiansKitchen",
@@ -7538,6 +7538,7 @@
     "tags": [
       "emblem"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7546,8 +7547,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_CheatCodePrismatic",
@@ -7563,6 +7563,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_CheatCodePrismatic.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7571,8 +7572,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_19_PyramidScheme",
@@ -7591,6 +7591,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7599,8 +7600,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_SweetTreats",
@@ -7618,6 +7618,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7626,8 +7627,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_OneBuffTwoBuff",
@@ -7645,6 +7645,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -7653,8 +7654,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_DeadlierCaps",
@@ -7672,6 +7672,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "ap",
@@ -7680,8 +7681,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_StarOfTheShow",
@@ -7701,6 +7701,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7709,8 +7710,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_IonicSparkPrismaticTour",
@@ -7733,6 +7733,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7741,8 +7742,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_KDAPrismaticTour",
@@ -7763,6 +7763,7 @@
       "trait",
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7771,8 +7772,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_19_PentakillPrismaticTour",
@@ -7795,6 +7795,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7803,8 +7804,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_Cloning",
@@ -7822,6 +7822,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7830,8 +7831,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_ComponentQuest",
@@ -7850,6 +7850,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7858,8 +7859,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_PentakillPrismaticTourPlus",
@@ -7881,6 +7881,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7889,8 +7890,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_CelestialBlessingIII",
@@ -7908,6 +7908,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -7916,8 +7917,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_BirthdayPresent",
@@ -7936,6 +7936,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "D",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7944,8 +7945,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "D"
+    }
   },
   {
     "id": "DA_RadiantRascal",
@@ -7963,6 +7963,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7971,8 +7972,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_HedgeFund",
@@ -7991,6 +7991,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -7999,8 +8000,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_GoldenEgg",
@@ -8018,6 +8018,7 @@
     "tags": [
       "econ"
     ],
+    "metaTier": "D",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8026,8 +8027,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "D"
+    }
   },
   {
     "id": "DA_DangerousDuetIII",
@@ -8045,6 +8045,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -8053,8 +8054,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_LevelUp",
@@ -8073,6 +8073,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8081,8 +8082,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_TraitLadder",
@@ -8100,6 +8100,7 @@
     "tags": [
       "emblem"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8108,8 +8109,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_SoulAwakening",
@@ -8130,6 +8130,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "hybrid",
@@ -8138,8 +8139,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_Royalties",
@@ -8159,6 +8159,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8167,8 +8168,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Augment19_Manager_ManagementTrack",
@@ -8192,6 +8192,7 @@
       "reroll",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "leona",
@@ -8203,8 +8204,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_Augment19_Manager_ManagementTrackPlus",
@@ -8228,6 +8228,7 @@
       "reroll",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "leona",
@@ -8239,8 +8240,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_ShoppingSpree",
@@ -8259,6 +8259,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8267,8 +8268,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_ShimmerscaleEssence",
@@ -8286,6 +8286,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -8294,8 +8295,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_GiantAndMighty",
@@ -8313,6 +8313,7 @@
     "tags": [
       "combat"
     ],
+    "metaTier": "C",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "tank",
@@ -8321,8 +8322,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "C"
+    }
   },
   {
     "id": "DA_Min_Max",
@@ -8342,6 +8342,7 @@
       "fast8",
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8350,8 +8351,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_ForgedInStrength",
@@ -8369,6 +8369,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8377,8 +8378,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_PandorasItemsIII",
@@ -8396,6 +8396,7 @@
     "tags": [
       "item"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8404,8 +8405,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_CallToChaos",
@@ -8421,6 +8421,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_CallToChaos.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8429,8 +8430,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_TrueDamagePrismaticTour",
@@ -8451,6 +8451,7 @@
       "trait",
       "econ"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8459,8 +8460,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_CommerceCore",
@@ -8476,6 +8476,7 @@
     "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/tft-augment/DA_CommerceCore.png",
     "associatedTraits": [],
     "tags": [],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8484,8 +8485,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_BuildABud",
@@ -8504,6 +8504,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8512,8 +8513,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_UrfsGrabBag",
@@ -8533,6 +8533,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8541,8 +8542,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_DuplicatorDeal",
@@ -8560,6 +8560,7 @@
     "tags": [
       "reroll"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8568,8 +8569,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_GoldenGamble",
@@ -8589,6 +8589,7 @@
       "reroll",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8597,8 +8598,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_GoldenGamblePlus",
@@ -8617,6 +8617,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8625,8 +8626,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_GoldenGamblePlusPlus",
@@ -8645,6 +8645,7 @@
       "econ",
       "item"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8653,8 +8654,7 @@
       "grantsEmblem": false,
       "grantsItems": true,
       "grantsEcon": true
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_PrismaticDestiny",
@@ -8673,6 +8673,7 @@
       "econ",
       "reroll"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8681,8 +8682,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_PrismaticDestinyPlus",
@@ -8701,6 +8701,7 @@
       "econ",
       "fast8"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8709,8 +8710,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": true
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_PrismaticTicket",
@@ -8728,6 +8728,7 @@
     "tags": [
       "reroll"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8736,8 +8737,7 @@
       "grantsEmblem": false,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_OceanSongCirclet",
@@ -8758,6 +8758,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "syndra"
@@ -8768,8 +8769,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_ChoreographerCirclet",
@@ -8790,6 +8790,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "garen"
@@ -8800,8 +8801,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_VirtuososCirclet",
@@ -8822,6 +8822,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "B",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -8830,8 +8831,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "B"
+    }
   },
   {
     "id": "DA_19_MosherCirclet",
@@ -8853,6 +8853,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "briar"
@@ -8863,8 +8864,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_HeartsteelCirclet",
@@ -8885,6 +8885,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "ksante"
@@ -8895,8 +8896,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_HitmakerCirclet",
@@ -8917,6 +8917,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "senna"
@@ -8927,8 +8928,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_IllBeatsCirclet",
@@ -8949,6 +8949,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "draven"
@@ -8959,8 +8960,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_IonicSparkCirclet",
@@ -8981,6 +8981,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "briar"
@@ -8991,8 +8992,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_JazzCirclet",
@@ -9013,6 +9013,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "bard"
@@ -9023,8 +9024,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_KDACirclet",
@@ -9045,6 +9045,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "kaisa"
@@ -9055,8 +9056,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_RenegadeCirclet",
@@ -9077,6 +9077,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "qiyana"
@@ -9087,8 +9088,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_PentakillCirclet",
@@ -9109,6 +9109,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "viego"
@@ -9119,8 +9120,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_ArcanistCirclet",
@@ -9141,6 +9141,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "swain"
@@ -9151,8 +9152,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_DemonVisionCirclet",
@@ -9173,6 +9173,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "swain"
@@ -9183,8 +9184,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_SwiftstrikerCirclet",
@@ -9205,6 +9205,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "bard"
@@ -9215,8 +9216,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_TrueDamageCirclet",
@@ -9237,6 +9237,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "A",
     "profile": {
       "mentionedChampions": [
         "ekko"
@@ -9247,8 +9248,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "A"
+    }
   },
   {
     "id": "DA_19_OceanSongCrown",
@@ -9270,6 +9270,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "syndra"
@@ -9280,8 +9281,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_ChoreographerCrown",
@@ -9302,6 +9302,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "syndra"
@@ -9312,8 +9313,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_VirtuososCrown",
@@ -9335,6 +9335,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "nasus"
@@ -9345,8 +9346,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_MosherCrown",
@@ -9367,6 +9367,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "camille"
@@ -9377,8 +9378,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_CursedCrown",
@@ -9396,6 +9396,7 @@
     "tags": [
       "emblem"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [],
       "damageFocus": "none",
@@ -9404,8 +9405,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_HeartsteelCrown",
@@ -9426,6 +9426,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "ksante"
@@ -9436,8 +9437,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_HitmakerCrown",
@@ -9459,6 +9459,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "senna"
@@ -9469,8 +9470,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_IllBeatsCrown",
@@ -9492,6 +9492,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "draven"
@@ -9502,8 +9503,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_IonicSparkCrown",
@@ -9524,6 +9524,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "elise"
@@ -9534,8 +9535,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_JazzCrown",
@@ -9557,6 +9557,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "galio"
@@ -9567,8 +9568,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_KDACrown",
@@ -9589,6 +9589,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "neeko"
@@ -9599,8 +9600,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_RenegadeCrown",
@@ -9621,6 +9621,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "qiyana"
@@ -9631,8 +9632,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_PentakillCrown",
@@ -9653,6 +9653,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "gnar"
@@ -9663,8 +9664,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_ArcanistCrown",
@@ -9686,6 +9686,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "swain"
@@ -9696,8 +9697,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_DemonVisionCrown",
@@ -9718,6 +9718,7 @@
       "emblem",
       "trait"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "camille"
@@ -9728,8 +9729,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_SwiftstrikerCrown",
@@ -9751,6 +9751,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "bard"
@@ -9761,8 +9762,7 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   },
   {
     "id": "DA_19_TrueDamageCrown",
@@ -9784,6 +9784,7 @@
       "trait",
       "combat"
     ],
+    "metaTier": "S",
     "profile": {
       "mentionedChampions": [
         "senna"
@@ -9794,7 +9795,6 @@
       "grantsEmblem": true,
       "grantsItems": false,
       "grantsEcon": false
-    },
-    "metaTier": "S"
+    }
   }
 ]
