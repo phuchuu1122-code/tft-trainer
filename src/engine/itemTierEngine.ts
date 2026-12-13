@@ -524,6 +524,7 @@ export interface ChampionBuildRow {
   id: string;
   itemIds: [string, string, string];
   hasArtifact: boolean;
+  hasRadiant: boolean;
   tier: AugmentMetaTier;
   avgPlace: number;
   delta: number;
@@ -547,11 +548,16 @@ export function getChampionDetailProfile(championId: string): ChampionDetailProf
   const itemRows = getItemTierList(champ.id);
   const topStandard = itemRows.filter((r) => r.item.category === 'standard').slice(0, 8);
   const topArtifacts = itemRows.filter((r) => r.item.category === 'artifact').slice(0, 3);
+  const topRadiants = itemRows.filter((r) => r.item.category === 'radiant').slice(0, 3);
 
   const builds: ChampionBuildRow[] = [];
   const seenKey = new Set<string>();
 
-  const pushBuild = (ids: [string, string, string], hasArtifact: boolean, baseDelta: number) => {
+  const pushBuild = (
+    ids: [string, string, string],
+    flags: { hasArtifact?: boolean; hasRadiant?: boolean },
+    baseDelta: number
+  ) => {
     const key = [...ids].sort().join('|');
     if (seenKey.has(key)) return;
     seenKey.add(key);
@@ -561,7 +567,8 @@ export function getChampionDetailProfile(championId: string): ChampionDetailProf
     builds.push({
       id: key,
       itemIds: ids,
-      hasArtifact,
+      hasArtifact: Boolean(flags.hasArtifact),
+      hasRadiant: Boolean(flags.hasRadiant),
       tier: deltaToTier(delta),
       avgPlace,
       delta,
@@ -569,17 +576,32 @@ export function getChampionDetailProfile(championId: string): ChampionDetailProf
     });
   };
 
-  // Artifact S+ signature build first (e.g. Seraphine: Blighting Jewel + Morello + Void Staff!)
+  // Radiant S+ signature builds (replacing matching base item if present to avoid duplicates)
+  for (let rIdx = 0; rIdx < Math.min(2, topRadiants.length); rIdx++) {
+    const rad = topRadiants[rIdx];
+    const base = rad.item.baseItemId;
+    const companions = [rec.core[0], rec.core[1], rec.optional].filter((id) => id !== base);
+    if (companions.length >= 2) {
+      const radDelta = Math.min(rIdx === 0 ? -0.78 : -0.62, rad.delta - (rIdx === 0 ? 0.34 : 0.2));
+      pushBuild([rad.item.id, companions[0], companions[1]], { hasRadiant: true }, radDelta);
+    }
+  }
+
+  // Artifact S+ signature builds (e.g. Seraphine: Blighting Jewel + Morello + Void Staff!)
   if (topArtifacts[0]) {
     const artDelta = Math.min(-0.68, topArtifacts[0].delta - 0.35);
-    pushBuild([topArtifacts[0].item.id, rec.core[0], rec.core[1]], true, artDelta);
+    pushBuild([topArtifacts[0].item.id, rec.core[0], rec.core[1]], { hasArtifact: true }, artDelta);
   }
   if (topArtifacts[1]) {
-    pushBuild([topArtifacts[1].item.id, rec.core[0], rec.optional], true, Math.min(-0.52, topArtifacts[1].delta - 0.18));
+    pushBuild(
+      [topArtifacts[1].item.id, rec.core[0], rec.optional],
+      { hasArtifact: true },
+      Math.min(-0.52, topArtifacts[1].delta - 0.18)
+    );
   }
 
   // Primary Core + Optional BiS
-  pushBuild([rec.core[0], rec.core[1], rec.optional], false, -0.56);
+  pushBuild([rec.core[0], rec.core[1], rec.optional], {}, -0.56);
 
   // Variations pairing the 2 core items with other top-performing items for this champion
   const flexPool = topStandard
@@ -588,14 +610,14 @@ export function getChampionDetailProfile(championId: string): ChampionDetailProf
 
   flexPool.slice(0, 5).forEach((flexId, idx) => {
     const d = -0.48 + idx * 0.07;
-    pushBuild([rec.core[0], rec.core[1], flexId], false, d);
+    pushBuild([rec.core[0], rec.core[1], flexId], {}, d);
   });
 
   if (flexPool[0]) {
-    pushBuild([rec.core[0], rec.optional, flexPool[0]], false, -0.32);
+    pushBuild([rec.core[0], rec.optional, flexPool[0]], {}, -0.32);
   }
   if (flexPool[1]) {
-    pushBuild([rec.core[1], rec.optional, flexPool[1]], false, -0.24);
+    pushBuild([rec.core[1], rec.optional, flexPool[1]], {}, -0.24);
   }
 
   builds.sort((a, b) => a.delta - b.delta);

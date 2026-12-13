@@ -42,6 +42,7 @@ export function ChampionDetailView({
   const { loadBoardToBuilder } = useAppStore();
   const [innerTab, setInnerTab] = useState<'builds' | 'items' | 'comps'>('builds');
   const [includeArtifacts, setIncludeArtifacts] = useState(true);
+  const [includeRadiants, setIncludeRadiants] = useState(true);
   const [tierSortDir, setTierSortDir] = useState<'desc' | 'asc'>('desc'); // desc = S->D, asc = D->S
 
   const profile = useMemo(() => getChampionDetailProfile(championId), [championId]);
@@ -61,16 +62,22 @@ export function ChampionDetailView({
   const { champion } = profile;
 
   const visibleBuilds = profile.builds
-    .filter((b) => includeArtifacts || !b.hasArtifact)
+    .filter((b) => (includeArtifacts || !b.hasArtifact) && (includeRadiants || !b.hasRadiant))
     .sort((a, b) => {
       const diff = TIER_ORDER[a.tier] - TIER_ORDER[b.tier] || a.delta - b.delta;
       return tierSortDir === 'desc' ? diff : -diff;
     });
 
-  const sortedSingleItems = [...singleItemRows].sort((a, b) => {
-    const diff = TIER_ORDER[a.tier] - TIER_ORDER[b.tier] || a.delta - b.delta;
-    return tierSortDir === 'desc' ? diff : -diff;
-  });
+  const sortedSingleItems = singleItemRows
+    .filter((row) => {
+      if (!includeArtifacts && row.item.category === 'artifact') return false;
+      if (!includeRadiants && row.item.category === 'radiant') return false;
+      return true;
+    })
+    .sort((a, b) => {
+      const diff = TIER_ORDER[a.tier] - TIER_ORDER[b.tier] || a.delta - b.delta;
+      return tierSortDir === 'desc' ? diff : -diff;
+    });
 
   const toggleTierSort = () => setTierSortDir((d) => (d === 'desc' ? 'asc' : 'desc'));
 
@@ -214,23 +221,42 @@ export function ChampionDetailView({
               ))}
             </div>
 
-            {innerTab === 'builds' && (
-              <label className="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 cursor-pointer select-none">
-                <span>{lang === 'vi' ? 'Trang Bị Tạo Tác' : 'Artifacts'}</span>
-                <button
-                  type="button"
-                  onClick={() => setIncludeArtifacts((v) => !v)}
-                  className={`w-9 h-5 rounded-full transition-colors p-0.5 cursor-pointer ${
-                    includeArtifacts ? 'bg-emerald-500' : 'bg-slate-700'
-                  }`}
-                >
-                  <div
-                    className={`w-4 h-4 rounded-full bg-white transition-transform ${
-                      includeArtifacts ? 'translate-x-4' : 'translate-x-0'
+            {(innerTab === 'builds' || innerTab === 'items') && (
+              <div className="flex flex-wrap items-center gap-3.5">
+                <label className="inline-flex items-center gap-2 text-xs font-semibold text-slate-300 cursor-pointer select-none">
+                  <span>{lang === 'vi' ? 'Trang Bị Tạo Tác' : 'Artifacts'}</span>
+                  <button
+                    type="button"
+                    onClick={() => setIncludeArtifacts((v) => !v)}
+                    className={`w-9 h-5 rounded-full transition-colors p-0.5 cursor-pointer ${
+                      includeArtifacts ? 'bg-emerald-500' : 'bg-slate-700'
                     }`}
-                  />
-                </button>
-              </label>
+                  >
+                    <div
+                      className={`w-4 h-4 rounded-full bg-white transition-transform ${
+                        includeArtifacts ? 'translate-x-4' : 'translate-x-0'
+                      }`}
+                    />
+                  </button>
+                </label>
+
+                <label className="inline-flex items-center gap-2 text-xs font-semibold text-amber-200 cursor-pointer select-none">
+                  <span>{lang === 'vi' ? 'Trang Bị Ánh Sáng' : 'Radiant Items'}</span>
+                  <button
+                    type="button"
+                    onClick={() => setIncludeRadiants((v) => !v)}
+                    className={`w-9 h-5 rounded-full transition-colors p-0.5 cursor-pointer ${
+                      includeRadiants ? 'bg-amber-400' : 'bg-slate-700'
+                    }`}
+                  >
+                    <div
+                      className={`w-4 h-4 rounded-full bg-white transition-transform ${
+                        includeRadiants ? 'translate-x-4' : 'translate-x-0'
+                      }`}
+                    />
+                  </button>
+                </label>
+              </div>
             )}
           </div>
 
