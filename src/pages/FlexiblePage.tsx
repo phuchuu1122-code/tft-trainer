@@ -39,6 +39,7 @@ export function FlexiblePage() {
     setTargetLevel,
     toggleLockedChampion,
     loadBoardToBuilder,
+    openChampionDetail,
   } = useAppStore();
 
   const [emblemSearch, setEmblemSearch] = useState('');
@@ -465,8 +466,16 @@ export function FlexiblePage() {
                       (a) => a.holderChampionId === c.id
                     );
                     return (
-                      <div key={uIdx} className="flex flex-col items-center w-14">
-                        <div className="relative">
+                      <button
+                        key={uIdx}
+                        type="button"
+                        onClick={() => openChampionDetail(c.id)}
+                        title={`${tText(c.name, lang)} — ${
+                          lang === 'vi' ? 'Bấm để xem chi tiết tướng' : 'Click to view champion details'
+                        }`}
+                        className="flex flex-col items-center w-14 cursor-pointer group/fchamp"
+                      >
+                        <div className="relative transition-transform group-hover/fchamp:scale-105">
                           <ChampAvatar champion={c} size="md" showCost showUnlockBadge />
                           {heldEmblems.length > 0 && (
                             <div className="absolute -top-1.5 -right-1.5 flex gap-0.5">
@@ -496,10 +505,10 @@ export function FlexiblePage() {
                             </div>
                           ))}
                         </div>
-                        <span className="text-[10px] font-semibold text-slate-200 truncate w-full text-center mt-0.5">
+                        <span className="text-[10px] font-semibold text-slate-200 group-hover/fchamp:text-sky-300 truncate w-full text-center mt-0.5 transition-colors">
                           {tText(c.name, lang)}
                         </span>
-                      </div>
+                      </button>
                     );
                   })}
                 </div>

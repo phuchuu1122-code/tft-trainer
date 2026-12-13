@@ -293,7 +293,7 @@ export function ReferencePage() {
             {filteredUnlocks.map((champ) => {
               const isDone = unlockedIds.includes(champ.id);
               return (
-                <button
+                <div
                   key={champ.id}
                   onClick={() => toggleUnlocked(champ.id)}
                   className={`text-left rounded-xl border p-3.5 flex items-start gap-3 transition cursor-pointer ${
@@ -302,7 +302,19 @@ export function ReferencePage() {
                       : 'bg-slate-900/70 border-slate-800 hover:border-fuchsia-500/40'
                   }`}
                 >
-                  <ChampAvatar champion={champ} size="md" showCost />
+                  <button
+                    type="button"
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      setInspectedChampId(champ.id);
+                    }}
+                    title={`${tText(champ.name, lang)} — ${
+                      lang === 'vi' ? 'Bấm để xem chi tiết tướng' : 'Click to view champion details'
+                    }`}
+                    className="shrink-0 rounded-lg hover:scale-105 transition-transform cursor-pointer"
+                  >
+                    <ChampAvatar champion={champ} size="md" showCost />
+                  </button>
                   <div className="flex-1 min-w-0">
                     <div className="flex items-center justify-between gap-2">
                       <div className="flex items-center gap-2 min-w-0">
@@ -346,7 +358,7 @@ export function ReferencePage() {
                       🔓 {tText(champ.unlockCondition, lang)}
                     </p>
                   </div>
-                </button>
+                </div>
               );
             })}
           </div>
@@ -977,10 +989,20 @@ export function ReferencePage() {
                   <p className="text-xs text-slate-300 leading-relaxed">{tText(tr.description, lang)}</p>
                   <div className="flex flex-wrap gap-1.5 pt-1">
                     {members.map((c) => (
-                      <div key={c.id} className="flex items-center gap-1 pr-2 rounded-lg bg-slate-950 border border-slate-800">
+                      <button
+                        key={c.id}
+                        type="button"
+                        onClick={() => setInspectedChampId(c.id)}
+                        title={`${tText(c.name, lang)} — ${
+                          lang === 'vi' ? 'Bấm để xem chi tiết tướng' : 'Click to view champion details'
+                        }`}
+                        className="flex items-center gap-1 pr-2 rounded-lg bg-slate-950 border border-slate-800 hover:border-sky-500/70 hover:bg-slate-900 transition cursor-pointer group/tchamp"
+                      >
                         <ChampAvatar champion={c} size="xs" />
-                        <span className="text-[10px] font-semibold text-slate-200">{tText(c.name, lang)}</span>
-                      </div>
+                        <span className="text-[10px] font-semibold text-slate-200 group-hover/tchamp:text-sky-300 transition-colors">
+                          {tText(c.name, lang)}
+                        </span>
+                      </button>
                     ))}
                   </div>
                 </div>
